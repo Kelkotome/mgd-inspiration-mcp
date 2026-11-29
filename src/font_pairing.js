@@ -326,11 +326,22 @@ function altPairs(e, a) {
   return { content: [{ type: "text", text: lines.join("\n") }],
     structuredContent: { font: e.font, page: null, match: "alternatives", alternatives_page: e.page, lookalikes: e.lookalikes, try_url: GENERATOR, pairs } };
 }
+// typo-b21 (29-Nov-2026): a prefix guide match ("Interstate" -> the Inter guide, because the key starts with "inter") gives way to an
+// exact free-alternatives entry when the rest of the name is not an edition word: "Interstate" is a different typeface, so it answers
+// with its alternatives page. "Sofia Pro" (rest "pro", an edition word) keeps the Sofia guide answer, as in typo-b20.
+function prefixIsOtherFont(q, g) {
+  if (!g || g.how !== "prefix") return false;
+  const key = fontKey(q), gk = btKey(g.v.font);
+  if (!key.startsWith(gk) || key === gk || ALT_EDITION.test(key.slice(gk.length))) return false;
+  return ALT_INDEX.some((x) => x.key === key);
+}
 export function fontPairing(a) {
   // exact / alias / prefix first; then a font that only appears as a partner on other guides; fuzzy spelling matches last, so a
   // partner-only font (e.g. "Crimson Pro") is never swapped for a different guide one edit away.
-  const alt = fpFind(a && a.font, { fuzzy: false }) ? null : altFind(a && a.font);
-  const f = fpFind(a && a.font, { fuzzy: false }) || (AS_PARTNER.has(fontKey(a && a.font)) || alt ? null : fpFind(a && a.font));
+  let g0 = fpFind(a && a.font, { fuzzy: false });
+  if (g0 && prefixIsOtherFont(a && a.font, g0)) g0 = null;   // typo-b21: "Interstate" is not an Inter cut
+  const alt = g0 ? null : altFind(a && a.font);
+  const f = g0 || (AS_PARTNER.has(fontKey(a && a.font)) || alt ? null : fpFind(a && a.font));
   if (!f) {
     const hit = AS_PARTNER.get(fontKey(a && a.font));
     if (hit && alt) {
