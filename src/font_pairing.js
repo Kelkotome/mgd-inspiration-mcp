@@ -282,6 +282,9 @@ export function knownFont(q) {
 // the name plus / minus vendor and edition words ("ITC Kabel", "OCR A Extended", "Bauhaus 93", "Edwardian Script" for "Edwardian Script ITC").
 const ALT_VENDOR = /^(itc|linotype|monotype|adobe|bitstream|urw)/;
 const ALT_EDITION = /^(std|pro|mt|lt|itc|ms|next|display|text|extended|regular|bold|light|medium|heavy|black|italic|ef|bt|com|roman|condensed|book|demi|d|\d+)*$/;
+// typo-b22 (29-Nov-2026): a SHORTER query never lands on an entry whose extra words are a weight: "Arial" is not "Arial Black"
+// (B22 adds Arial Black, and "Arial" must keep its partner answer). The longer-query direction ("Bauhaus 93", "Sabon Next") is unchanged.
+const ALT_WEIGHT = /(regular|bold|light|medium|heavy|black|demi)/;
 const ALT_INDEX = [];
 for (const e of ALTERNATIVES) for (const n of [e.font, ...(e.aliases || [])]) ALT_INDEX.push({ key: btKey(n), e });
 const altStrip = (k) => { const m = k.match(ALT_VENDOR); return m && k.length - m[0].length >= 4 ? k.slice(m[0].length) : k; };
@@ -292,7 +295,7 @@ export function altFind(q) {
   if (exact) return exact.e;
   const k = altStrip(key);
   const hit = ALT_INDEX.map((x) => ({ x, s: altStrip(x.key) })).filter(({ s }) => s.length >= 4 &&
-    (k === s || (k.startsWith(s) && ALT_EDITION.test(k.slice(s.length))) || (s.startsWith(k) && k.length >= 4 && ALT_EDITION.test(s.slice(k.length)))))
+    (k === s || (k.startsWith(s) && ALT_EDITION.test(k.slice(s.length))) || (s.startsWith(k) && k.length >= 4 && ALT_EDITION.test(s.slice(k.length)) && !ALT_WEIGHT.test(s.slice(k.length)))))
     .sort((a, b) => b.s.length - a.s.length)[0];
   return hit ? hit.x.e : null;
 }
