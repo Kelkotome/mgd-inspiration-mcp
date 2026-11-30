@@ -335,6 +335,9 @@ function altPairs(e, a) {
 function prefixIsOtherFont(q, g) {
   if (!g || g.how !== "prefix") return false;
   const key = fontKey(q), gk = btKey(g.v.font);
+  // typo-b23 (30-Nov-2026): the forward-prefix case too ("Gordita" -> the Gorditas guide, "Museo" -> MuseoModerno): when the query is
+  // exactly a free-alternatives entry and only a shorter start of the guide's name, it is a different typeface.
+  if (key && key !== gk && gk.startsWith(key)) return ALT_INDEX.some((x) => x.key === key);
   if (!key.startsWith(gk) || key === gk || ALT_EDITION.test(key.slice(gk.length))) return false;
   return ALT_INDEX.some((x) => x.key === key);
 }
