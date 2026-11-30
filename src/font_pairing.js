@@ -52,6 +52,8 @@ const ALIASES = {
   // fonts r5 (17-Nov-2026): Trajan's Adobe family names ("Trajan Pro" is the OpenType release, "Trajan Pro 3" the current Adobe Fonts
   // family, CSS name trajan-pro-3) answer with the Trajan guide. Trajan Sans is a different design and stays an honest zero.
   trajanpro: "trajan", trajanpro3: "trajan",
+  // typo-b24 (30-Nov-2026): fold-ins named in the B24 guides' "Also covers" notes (same design, other size / spacing cut)
+  slabo13px: "slabo27px", bizudgothic: "bizudpgothic",
 };
 // MCP r4: a Noto family for another script ("Noto Sans Thai", "Noto Serif Devanagari", "Noto Sans HK") is not stretched to the Latin or
 // another script's Noto entry by the prefix step: different script, different pairing advice. Only a display cut of the same family is.
@@ -73,6 +75,14 @@ function variantParent(q) {
   }
   return null;
 }
+// typo-b24 (30-Nov-2026): when the query is itself a Google Fonts family, a shorter guide only answers by prefix if its name ends on a word
+// boundary of the query ("Lobster Two" -> Lobster, "Radio Canada Big" -> Radio Canada), never inside a word: the new Play guide must not
+// swallow "Playwrite US Trad" or "Playfair Display SC", and the Playfair guide must not take "Playfair Display SC" from Playfair Display.
+const gfWords = (s) => String(s || "").replace(/\b(font|fonts|typeface|typefaces|pairing|pairings|pair|pairs|with|for|what|goes|go)\b/gi, " ").toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+function gfWordPrefix(q, font) {
+  const a = gfWords(q), b = gfWords(font);
+  return b.length <= a.length && b.every((w, i) => w === a[i]);
+}
 export function fpFind(q, { fuzzy = true } = {}) {
   const key = fontKey(q);
   if (!key) return null;
@@ -81,8 +91,8 @@ export function fpFind(q, { fuzzy = true } = {}) {
   const al = ALIASES[key] && BY_KEY.get(ALIASES[key]);
   if (al) return { v: al.v, how: "alias" };
   const isGf = GF_KEYS.has(key);
-  const pre = INDEX.filter((x) => (key.length >= 4 && !isGf && x.key.startsWith(key)) || (key.startsWith(x.key) && !SIBLING.test(key.slice(x.key.length)) && !NOTO_OTHER_SCRIPT(key, x.key)))
-    .sort((a, b) => a.key.length - b.key.length)[0];
+  const pre = INDEX.filter((x) => (key.length >= 4 && !isGf && x.key.startsWith(key)) || (key.startsWith(x.key) && !SIBLING.test(key.slice(x.key.length)) && !NOTO_OTHER_SCRIPT(key, x.key) && (!isGf || gfWordPrefix(q, x.v.font))))
+    .sort((a, b) => (isGf ? b.key.length - a.key.length : a.key.length - b.key.length))[0];   // typo-b24: a Google family query takes its longest guide (Playfair Display SC -> Playfair Display, not Playfair)
   if (pre) return { v: pre.v, how: "prefix" };
   const par = variantParent(q);
   if (par) return { v: par.v, how: "variant" };

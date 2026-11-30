@@ -44286,5 +44286,1880 @@
     "body_gf": true
    }
   ]
+ },
+ "playfair": {
+  "font": "Playfair",
+  "page": "https://madegooddesigns.com/playfair-font-pairings/",
+  "about": {
+   "category": "Serif",
+   "designers": [
+    "Claus Eggers Sørensen"
+   ],
+   "added": 2023
+  },
+  "pairs": [
+   {
+    "heading": "Libre Franklin",
+    "body": "Playfair",
+    "group": "Sans-Serif Pairings",
+    "why": "Libre Franklin has the confident American gothic shapes of a newspaper section head, sitting above Playfair text that stays sturdy at reading sizes.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Archivo Narrow",
+    "body": "Playfair",
+    "group": "Sans-Serif Pairings",
+    "why": "Archivo Narrow packs long headlines into tight columns, while the Agate end of Playfair handles dense listings, results and small print below.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Work Sans",
+    "body": "Playfair",
+    "group": "Sans-Serif Pairings",
+    "why": "Work Sans brings slightly wide, open letters to menus and buttons on a blog where Playfair carries every paragraph of the posts themselves.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Playfair",
+    "body": "Source Sans 3",
+    "group": "Sans-Serif Pairings",
+    "why": "Source Sans 3 shares Cyrillic and Vietnamese support with Playfair, so a bilingual report can keep one sans body voice under serif headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Playfair",
+    "body": "Karla",
+    "group": "Sans-Serif Pairings",
+    "why": "Karla is a compact grotesque for product pages, letting a high contrast Playfair title at Needlepoint size do the talking above plain descriptions.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "radley": {
+  "font": "Radley",
+  "page": "https://madegooddesigns.com/radley-font-pairings/",
+  "about": {
+   "category": "Serif",
+   "designers": [
+    "Vernon Adams"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "Radley",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato has semi rounded details that soften next to the carved serifs, making it a steady text face for cafe websites and farm shop newsletters.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Radley",
+    "body": "Alegreya Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Alegreya Sans keeps a calligraphic, humanist stroke, which echoes the hand made feel of Radley on book jackets and literary event pages.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Radley",
+    "body": "Cabin",
+    "group": "Sans-Serif Pairings",
+    "why": "Cabin draws on classic humanist sans models with a touch of geometry, a good fit for workshop timetables and craft course listings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Radley",
+    "body": "Josefin Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Josefin Sans has elegant, vintage geometric capitals, ideal for labels where a Radley brand name sits above small caps details.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Radley",
+    "body": "Mulish",
+    "group": "Sans-Serif Pairings",
+    "why": "Mulish is a minimal sans with even spacing, keeping order forms, prices and checkout text calm under a carved serif shop name.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "brygada 1918": {
+  "font": "Brygada 1918",
+  "page": "https://madegooddesigns.com/brygada-1918-font-pairings/",
+  "about": {
+   "category": "Serif",
+   "designers": [
+    "Capitalics",
+    "Mateusz Machalski",
+    "Borys Kosmynka",
+    "Ania Wieluńska",
+    "Przemysław Hoffer"
+   ],
+   "added": 2021
+  },
+  "pairs": [
+   {
+    "heading": "Fira Sans",
+    "body": "Brygada 1918",
+    "group": "Sans-Serif Pairings",
+    "why": "Fira Sans offers Greek and Cyrillic like Brygada, so headings in a multilingual catalogue stay in one sans family across every language.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "IBM Plex Sans",
+    "body": "Brygada 1918",
+    "group": "Sans-Serif Pairings",
+    "why": "IBM Plex Sans has a slightly engineered, industrial feel that suits the square slab serifs of Brygada in histories of design and technology.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Manrope",
+    "body": "Brygada 1918",
+    "group": "Sans-Serif Pairings",
+    "why": "Manrope is a modern geometric grotesque with Greek and Cyrillic, giving a fresh, open headline voice above long Brygada paragraphs.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Brygada 1918",
+    "body": "Archivo",
+    "group": "Sans-Serif Pairings",
+    "why": "Archivo is a sturdy grotesque for exhibition posters, carrying dates and venue details under a short, confident Brygada Bold title.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Brygada 1918",
+    "body": "Public Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Public Sans is neutral and highly legible, a sensible small text partner for book covers and leaflets where Brygada sets the title.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "markazi text": {
+  "font": "Markazi Text",
+  "page": "https://madegooddesigns.com/markazi-text-font-pairings/",
+  "about": {
+   "category": "Serif",
+   "designers": [
+    "Borna Izadpanah",
+    "Florian Runge",
+    "Fiona Ross"
+   ],
+   "added": 2018
+  },
+  "pairs": [
+   {
+    "heading": "Cairo",
+    "body": "Markazi Text",
+    "group": "Sans-Serif Pairings",
+    "why": "Cairo is a contemporary Arabic and Latin sans with a strong, square rhythm, giving clear headlines above Markazi paragraphs in news pages.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Readex Pro",
+    "body": "Markazi Text",
+    "group": "Sans-Serif Pairings",
+    "why": "Readex Pro has a wide, open build that stays clear at small sizes, so section heads and navigation stay crisp while Markazi carries the articles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Lalezar",
+    "body": "Markazi Text",
+    "group": "Sans-Serif Pairings",
+    "why": "Lalezar is a heavy display face by the same Arabic designer, adding punch to posters and covers while Markazi sets the calm text below.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Markazi Text",
+    "body": "Tajawal",
+    "group": "Sans-Serif Pairings",
+    "why": "Tajawal has light, open shapes for dense interface text, with Markazi headings giving app screens and dashboards a bookish touch.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Markazi Text",
+    "body": "Almarai",
+    "group": "Sans-Serif Pairings",
+    "why": "Almarai is a plain, rounded Arabic sans for short reports and forms, letting Markazi titles bring a printed, literary feel above it.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "slabo 27px": {
+  "font": "Slabo 27px",
+  "page": "https://madegooddesigns.com/slabo-27px-font-pairings/",
+  "about": {
+   "category": "Serif",
+   "designers": [
+    "John Hudson"
+   ],
+   "added": 2014
+  },
+  "pairs": [
+   {
+    "heading": "Slabo 27px",
+    "body": "Roboto",
+    "group": "Sans-Serif Pairings",
+    "why": "Roboto is the familiar Android sans, so ad copy and app cards look native while a Slabo 27px headline adds a sturdy serif accent.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Slabo 27px",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans has open forms and a large x height, ideal for blog text and help pages under short Slabo titles set close to 27 pixels.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Slabo 27px",
+    "body": "Nunito Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Nunito Sans adds a soft, friendly tone to newsletters and landing pages, balancing the firm slab serifs of the Slabo heading.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Slabo 27px",
+    "body": "PT Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "PT Sans has a slightly narrow, humanist build that fits sidebars and card text, keeping layouts compact under Slabo headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Slabo 27px",
+    "body": "Merriweather Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Merriweather Sans shares low contrast and sturdy shapes with Slabo, a coherent pair for reports and dashboards read on small screens.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "tiktok sans": {
+  "font": "TikTok Sans",
+  "page": "https://madegooddesigns.com/tiktok-sans-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Grilli Type",
+    "Contrast Foundry",
+    "Type Network"
+   ],
+   "added": 2025
+  },
+  "pairs": [
+   {
+    "heading": "Newsreader",
+    "body": "TikTok Sans",
+    "group": "Serif Pairings",
+    "why": "Newsreader brings sharp serif contrast to headlines on a creator blog, so the compact app sans underneath clearly reads as the explaining voice.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Bricolage Grotesque",
+    "body": "TikTok Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Bricolage Grotesque has ink traps and a slightly odd swagger that give launch pages a louder title while the app face handles every label and paragraph.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Instrument Serif",
+    "body": "TikTok Sans",
+    "group": "Serif Pairings",
+    "why": "Instrument Serif is narrow and elegant at display sizes, a calm contrast for fashion or beauty campaigns where captions stay in the platform typeface.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "TikTok Sans",
+    "body": "Literata",
+    "group": "Serif Pairings",
+    "why": "Literata was drawn for long reading on screens and covers Greek and Cyrillic too, so help centres and essays can keep TikTok Sans as the section titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "TikTok Sans",
+    "body": "IBM Plex Mono",
+    "group": "Monospace Pairings",
+    "why": "IBM Plex Mono suits API references and code samples, letting developer docs use wide TikTok Sans headings above monospaced examples and parameter tables.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "play": {
+  "font": "Play",
+  "page": "https://madegooddesigns.com/play-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Jonas Hecksher"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "Play",
+    "body": "Roboto",
+    "group": "Sans-Serif Pairings",
+    "why": "Roboto shares a mechanical, geometric undertone with Play, so dashboard titles and dense data tables feel like one engineered system.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Play",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato has semi rounded details and a wide weight range, softening product pages where Play headings could otherwise look too technical.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Play",
+    "body": "Merriweather",
+    "group": "Serif Pairings",
+    "why": "Merriweather offers sturdy serifs and true italics for long tech reviews, a reading texture the two weight square sans cannot supply alone.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Play",
+    "body": "Fira Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Fira Sans covers Cyrillic and Greek as Play does, which keeps multilingual game manuals and app stores consistent across every translation.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Play",
+    "body": "Karla",
+    "group": "Sans-Serif Pairings",
+    "why": "Karla is a quirky grotesque with slightly eccentric curves that loosen startup sites and portfolio pages beneath squared Play titles.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "radio canada": {
+  "font": "Radio Canada",
+  "page": "https://madegooddesigns.com/radio-canada-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Charles Daoud",
+    "Coppers and Brasses",
+    "Alexandre Saumier Demers",
+    "Jacques Le Bailly"
+   ],
+   "added": 2022
+  },
+  "pairs": [
+   {
+    "heading": "Source Serif 4",
+    "body": "Radio Canada",
+    "group": "Serif Pairings",
+    "why": "Source Serif 4 has optical sizes and measured contrast that make front page headlines feel authoritative above calm humanist reporting.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Bebas Neue",
+    "body": "Radio Canada",
+    "group": "Display Pairings",
+    "why": "Bebas Neue is a tall all capitals display face for breaking news banners and event posters, with the broadcaster sans carrying the details.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Roboto Slab",
+    "body": "Radio Canada",
+    "group": "Serif Pairings",
+    "why": "Roboto Slab has blunt slab serifs that give community notices and public service pages a firm, official title above friendly body text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Radio Canada",
+    "body": "PT Serif",
+    "group": "Serif Pairings",
+    "why": "PT Serif has sober, sturdy serifs that read comfortably at length, so long form features can run under bold Radio Canada section titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Radio Canada",
+    "body": "Lora",
+    "group": "Serif Pairings",
+    "why": "Lora has brushed curves and a warm italic for culture and arts coverage, with Radio Canada headings keeping the newsroom identity.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "pathway extreme": {
+  "font": "Pathway Extreme",
+  "page": "https://madegooddesigns.com/pathway-extreme-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Eduardo Tunni"
+   ],
+   "added": 2023
+  },
+  "pairs": [
+   {
+    "heading": "Pathway Extreme",
+    "body": "Lora",
+    "group": "Serif Pairings",
+    "why": "Lora has rounded, calligraphic curves that relax magazine features after a tightly packed narrow grotesque headline and standfirst.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Pathway Extreme",
+    "body": "Work Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Work Sans is noticeably wider than the condensed headings, so event schedules and posters gain contrast in rhythm as well as in weight.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Pathway Extreme",
+    "body": "Spectral",
+    "group": "Serif Pairings",
+    "why": "Spectral has quiet contrast and a light, even texture, so annual reports and essays get roomy pages under compact grotesque titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Pathway Extreme",
+    "body": "Libre Franklin",
+    "group": "Sans-Serif Pairings",
+    "why": "Libre Franklin shares American gothic roots with narrow grotesques, so corporate sites read as one tradition at two different widths.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Pathway Extreme",
+    "body": "Karla",
+    "group": "Sans-Serif Pairings",
+    "why": "Karla has open apertures and a slightly irregular personality that soften condensed headings on studio portfolios and small brand sites.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "gudea": {
+  "font": "Gudea",
+  "page": "https://madegooddesigns.com/gudea-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Agustina Mingote"
+   ],
+   "added": 2012
+  },
+  "pairs": [
+   {
+    "heading": "Zilla Slab",
+    "body": "Gudea",
+    "group": "Serif Pairings",
+    "why": "Zilla Slab has square slabs and a confident bold that give engineering reports firm chapter titles over compact humanist text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Archivo Black",
+    "body": "Gudea",
+    "group": "Display Pairings",
+    "why": "Archivo Black is a heavy grotesque for map titles and signage headers, supplying the display weight that Gudea itself does not have.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Big Shoulders",
+    "body": "Gudea",
+    "group": "Sans-Serif Pairings",
+    "why": "Big Shoulders is tall and industrial, echoing site hoardings and construction signs above Gudea notes and specifications.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Gudea",
+    "body": "Bitter",
+    "group": "Serif Pairings",
+    "why": "Bitter is a screen friendly slab serif for long project write ups, with compact Gudea titles keeping a technical voice.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Gudea",
+    "body": "Space Mono",
+    "group": "Monospace Pairings",
+    "why": "Space Mono suits data sheets and spec tables, where fixed width figures line up under narrow Gudea headings and labels.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "zen kaku gothic new": {
+  "font": "Zen Kaku Gothic New",
+  "page": "https://madegooddesigns.com/zen-kaku-gothic-new-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Yoshimichi Ohira"
+   ],
+   "added": 2021
+  },
+  "pairs": [
+   {
+    "heading": "Zen Old Mincho",
+    "body": "Zen Kaku Gothic New",
+    "group": "Serif Pairings",
+    "why": "Zen Old Mincho comes from the same designer, so its brush shaped strokes contrast with the gothic while kana proportions and overall colour stay related.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Shippori Mincho",
+    "body": "Zen Kaku Gothic New",
+    "group": "Serif Pairings",
+    "why": "Shippori Mincho brings sharp, bookish hairlines to feature titles, a literary note over the plainer gothic paragraphs.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Dela Gothic One",
+    "body": "Zen Kaku Gothic New",
+    "group": "Sans-Serif Pairings",
+    "why": "Dela Gothic One is a fat poster gothic; one line of it above Regular text creates a loud campaign headline without changing genre.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Zen Kaku Gothic New",
+    "body": "Zen Kaku Gothic Antique",
+    "group": "Sans-Serif Pairings",
+    "why": "Zen Kaku Gothic Antique has slightly more traditional kana, so it can take the long reading text while New sets crisper headings in Bold.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Zen Kaku Gothic New",
+    "body": "Source Serif 4",
+    "group": "Serif Pairings",
+    "why": "Source Serif 4 suits the English half of a bilingual site, giving Latin paragraphs a bookish texture under Japanese headings set in the gothic.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "m plus 1p": {
+  "font": "M PLUS 1p",
+  "page": "https://madegooddesigns.com/m-plus-1p-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Coji Morishita",
+    "M+ Fonts Project"
+   ],
+   "added": 2017
+  },
+  "pairs": [
+   {
+    "heading": "M PLUS Rounded 1c",
+    "body": "M PLUS 1p",
+    "group": "Sans-Serif Pairings",
+    "why": "M PLUS Rounded 1c shares the M+ skeleton with softened terminals, so titles turn friendly while letter widths and rhythm match the text exactly.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Kaisei Opti",
+    "body": "M PLUS 1p",
+    "group": "Serif Pairings",
+    "why": "Kaisei Opti is a crisp Mincho for headings, adding a formal, printed accent above the rounded geometry of the sans.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "DotGothic16",
+    "body": "M PLUS 1p",
+    "group": "Sans-Serif Pairings",
+    "why": "DotGothic16 is a pixel gothic; it turns menus and level titles into something retro while M PLUS 1p handles the dialogue boxes.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "M PLUS 1p",
+    "body": "Manrope",
+    "group": "Sans-Serif Pairings",
+    "why": "Manrope has open, geometric Latin for English interface strings, sitting comfortably under M PLUS 1p ExtraBold screen titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "M PLUS 1p",
+    "body": "Klee One",
+    "group": "Script Pairings",
+    "why": "Klee One looks like neat pencil writing, an approachable reading face for worksheets or picture book text under a Black title.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "sawarabi gothic": {
+  "font": "Sawarabi Gothic",
+  "page": "https://madegooddesigns.com/sawarabi-gothic-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "mshio"
+   ],
+   "added": 2018
+  },
+  "pairs": [
+   {
+    "heading": "Sawarabi Mincho",
+    "body": "Sawarabi Gothic",
+    "group": "Serif Pairings",
+    "why": "Sawarabi Mincho is the companion serif from the same project, so its titles share stroke logic with the gothic labels below.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Hina Mincho",
+    "body": "Sawarabi Gothic",
+    "group": "Serif Pairings",
+    "why": "Hina Mincho has a delicate, slightly old fashioned voice for headings on small shop or cafe sites with brief Sawarabi text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Kosugi Maru",
+    "body": "Sawarabi Gothic",
+    "group": "Sans-Serif Pairings",
+    "why": "Kosugi Maru brings rounded strokes to section titles, softening a page whose small print stays in the sharper gothic.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Yusei Magic",
+    "body": "Sawarabi Gothic",
+    "group": "Sans-Serif Pairings",
+    "why": "Yusei Magic looks like marker lettering, a playful headline for menus or workshop flyers above tidy caption text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Sawarabi Gothic",
+    "body": "Noto Sans JP",
+    "group": "Sans-Serif Pairings",
+    "why": "Noto Sans JP offers a much larger kanji repertoire and many weights, so it can carry long paragraphs where Sawarabi Gothic would run out of characters.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "line seed jp": {
+  "font": "LINE Seed JP",
+  "page": "https://madegooddesigns.com/line-seed-jp-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "LY Corporation",
+    "RixFont",
+    "Fontworks"
+   ],
+   "added": null
+  },
+  "pairs": [
+   {
+    "heading": "LINE Seed JP",
+    "body": "Noto Sans JP",
+    "group": "Sans-Serif Pairings",
+    "why": "Noto Sans JP is neutral and comprehensive, so long help articles and terms pages stay calm under LINE Seed JP headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Zen Maru Gothic",
+    "body": "LINE Seed JP",
+    "group": "Sans-Serif Pairings",
+    "why": "Zen Maru Gothic matches the friendly rounded mood in titles while adding a softer, more handmade curve than the geometric brand face.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Shippori Antique",
+    "body": "LINE Seed JP",
+    "group": "Sans-Serif Pairings",
+    "why": "Shippori Antique has an old printed flavour for headlines, a contrast for editorial features inside an otherwise modern product.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Mochiy Pop One",
+    "body": "LINE Seed JP",
+    "group": "Sans-Serif Pairings",
+    "why": "Mochiy Pop One is chunky and cheerful, apt for sticker style promo titles over short LINE Seed JP descriptions.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Kaisei Tokumin",
+    "body": "LINE Seed JP",
+    "group": "Serif Pairings",
+    "why": "Kaisei Tokumin is a heavy, high contrast Mincho for headlines, bringing drama to announcements set in the clean brand gothic.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "biz udpgothic": {
+  "font": "BIZ UDPGothic",
+  "page": "https://madegooddesigns.com/biz-udpgothic-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Type Bank Co.",
+    "Morisawa Inc."
+   ],
+   "added": 2022
+  },
+  "pairs": [
+   {
+    "heading": "BIZ UDPGothic",
+    "body": "BIZ UDPMincho",
+    "group": "Serif Pairings",
+    "why": "BIZ UDPMincho shares the universal design brief, so reports can follow the classic gothic heading over Mincho text without losing clarity.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "BIZ UDPGothic",
+    "body": "Atkinson Hyperlegible",
+    "group": "Sans-Serif Pairings",
+    "why": "Atkinson Hyperlegible distinguishes easily confused Latin characters, a fitting body face for English sections of accessible bilingual handouts.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Zen Old Mincho",
+    "body": "BIZ UDPGothic",
+    "group": "Serif Pairings",
+    "why": "Zen Old Mincho gives brochure and newsletter titles a traditional, warm accent above the very clear gothic body.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Murecho",
+    "body": "BIZ UDPGothic",
+    "group": "Sans-Serif Pairings",
+    "why": "Murecho is a crisp modern gothic with many weights, letting slide and poster titles go much heavier than the two BIZ styles allow.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Lexend",
+    "body": "BIZ UDPGothic",
+    "group": "Sans-Serif Pairings",
+    "why": "Lexend has wide, even Latin letters for English slide titles and course names above Japanese body text in BIZ UDPGothic.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "anek bangla": {
+  "font": "Anek Bangla",
+  "page": "https://madegooddesigns.com/anek-bangla-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Ek Type"
+   ],
+   "added": 2022
+  },
+  "pairs": [
+   {
+    "heading": "Anek Bangla",
+    "body": "Hind Siliguri",
+    "group": "Sans-Serif Pairings",
+    "why": "Hind Siliguri has an even, low contrast Bengali texture that reads comfortably in app copy, so a wide Anek headline above it stays the only loud element.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Anek Bangla",
+    "body": "Noto Serif Bengali",
+    "group": "Serif Pairings",
+    "why": "Noto Serif Bengali brings modulated, bookish strokes for long articles, a clear change of voice from the sharp terminals Anek shows in its bolder weights.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Anek Bangla",
+    "body": "Tiro Bangla",
+    "group": "Serif Pairings",
+    "why": "Tiro Bangla follows a classic printed Bengali model and also comes in an italic style, useful for literary magazines that open each story with a condensed Anek title.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Anek Bangla",
+    "body": "Noto Sans Bengali",
+    "group": "Sans-Serif Pairings",
+    "why": "Noto Sans Bengali gives a neutral, widely tested reading face for government forms and help pages where Anek is reserved for section titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Anek Bangla",
+    "body": "Source Serif 4",
+    "group": "Serif Pairings",
+    "why": "Source Serif 4 covers only Latin, which suits English summaries and footnotes on a bilingual page whose Bangla headlines are set in Anek.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "sumana": {
+  "font": "Sumana",
+  "page": "https://madegooddesigns.com/sumana-font-pairings/",
+  "about": {
+   "category": "Serif",
+   "designers": [
+    "Cyreal"
+   ],
+   "added": 2015
+  },
+  "pairs": [
+   {
+    "heading": "Mukta",
+    "body": "Sumana",
+    "group": "Sans-Serif Pairings",
+    "why": "Mukta is a Devanagari sans from Ek Type with seven weights, giving a crisp heading ladder that Sumana alone cannot build from two styles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Poppins",
+    "body": "Sumana",
+    "group": "Sans-Serif Pairings",
+    "why": "Poppins pairs geometric Latin with a Devanagari subset, so a startup or course site can keep headlines modern while lessons read in Sumana.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Yatra One",
+    "body": "Sumana",
+    "group": "Sans-Serif Pairings",
+    "why": "Yatra One is a single weight display face with lively Devanagari strokes, best for festival banners and story titles above calm Sumana text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Sumana",
+    "body": "Hind",
+    "group": "Sans-Serif Pairings",
+    "why": "Hind sets dense interface copy and help articles cleanly, while a Sumana Bold title adds a warmer, more literary signal at the top.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Sumana",
+    "body": "Noto Sans Devanagari",
+    "group": "Sans-Serif Pairings",
+    "why": "Noto Sans Devanagari offers broad language support and many weights, a safe text choice under a Sumana heading for public service pages.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "noto nastaliq urdu": {
+  "font": "Noto Nastaliq Urdu",
+  "page": "https://madegooddesigns.com/noto-nastaliq-urdu-font-pairings/",
+  "about": {
+   "category": "Serif",
+   "designers": [
+    "Google"
+   ],
+   "added": 2020
+  },
+  "pairs": [
+   {
+    "heading": "Noto Sans Arabic",
+    "body": "Noto Nastaliq Urdu",
+    "group": "Sans-Serif Pairings",
+    "why": "Noto Sans Arabic is a low contrast Arabic script sans from the same Noto project, clear for menus, tabs and labels around Nastaliq paragraphs.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Vazirmatn",
+    "body": "Noto Nastaliq Urdu",
+    "group": "Sans-Serif Pairings",
+    "why": "Vazirmatn carries nine weights of Arabic script sans for dashboards and data, keeping numbers and short labels tidy beside flowing Nastaliq text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Noto Sans",
+    "body": "Noto Nastaliq Urdu",
+    "group": "Sans-Serif Pairings",
+    "why": "Noto Sans gives English a full Latin text family beside the basic Latin inside the Nastaliq file, so names, links and code snippets in an Urdu article match the Noto system.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Noto Nastaliq Urdu",
+    "body": "Noto Naskh Arabic",
+    "group": "Serif Pairings",
+    "why": "Noto Naskh Arabic sets compact Naskh paragraphs for glossaries and footnotes, while Nastaliq headings keep the familiar Urdu look on top.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Noto Nastaliq Urdu",
+    "body": "Scheherazade New",
+    "group": "Serif Pairings",
+    "why": "Scheherazade New is a traditional Naskh text face from SIL with wide language coverage, a fit for scholarly notes under Nastaliq chapter titles.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "secular one": {
+  "font": "Secular One",
+  "page": "https://madegooddesigns.com/secular-one-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Michal Sahar"
+   ],
+   "added": 2016
+  },
+  "pairs": [
+   {
+    "heading": "Secular One",
+    "body": "Assistant",
+    "group": "Sans-Serif Pairings",
+    "why": "Light, open Hebrew and Latin text weights in Assistant keep paragraphs airy under the darker, more characterful Secular One titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Secular One",
+    "body": "Frank Ruhl Libre",
+    "group": "Serif Pairings",
+    "why": "Seven weights of bookish Hebrew serif in Frank Ruhl Libre give long reading the traditional texture a sturdy sans headline lacks.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Secular One",
+    "body": "David Libre",
+    "group": "Serif Pairings",
+    "why": "Offered in Regular, Medium and Bold, David Libre makes a sound serif base for legal, academic or literary text below sans titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Secular One",
+    "body": "Heebo",
+    "group": "Sans-Serif Pairings",
+    "why": "With nine neutral grotesque weights for interfaces, Heebo lets Secular One headings supply a human, slightly quirky tone.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Secular One",
+    "body": "Noto Serif Hebrew",
+    "group": "Serif Pairings",
+    "why": "Running from Thin to Black, Noto Serif Hebrew suits books and reports, and its text weight can be tuned precisely under short Secular One section heads.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "dongle": {
+  "font": "Dongle",
+  "page": "https://madegooddesigns.com/dongle-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Yanghee Ryu"
+   ],
+   "added": 2021
+  },
+  "pairs": [
+   {
+    "heading": "Dongle",
+    "body": "Gowun Dodum",
+    "group": "Sans-Serif Pairings",
+    "why": "Gowun Dodum is another Yanghee Ryu design, a soft Korean sans whose gentle strokes share a warmth with Dongle while reading evenly in paragraphs.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Dongle",
+    "body": "Nanum Gothic",
+    "group": "Sans-Serif Pairings",
+    "why": "Nanum Gothic is a familiar Korean screen sans, giving app and web text a neutral backdrop for rounded Dongle titles and buttons.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Dongle",
+    "body": "Noto Sans KR",
+    "group": "Sans-Serif Pairings",
+    "why": "Noto Sans KR spans thin to black weights, so complex product pages can build a full hierarchy beneath one cheerful Dongle headline.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Dongle",
+    "body": "Gothic A1",
+    "group": "Sans-Serif Pairings",
+    "why": "Gothic A1 has a crisp, contemporary feel with nine weights, a good balance for brands that want Dongle playfulness without looking childish.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Dongle",
+    "body": "Gowun Batang",
+    "group": "Serif Pairings",
+    "why": "Gowun Batang adds a calm Korean serif for stories and recipes, a gentle contrast to the round, bubbly shapes of Dongle headings.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "acme": {
+  "font": "Acme",
+  "page": "https://madegooddesigns.com/acme-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Juan Pablo del Peral",
+    "HT Fonts"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "Acme",
+    "body": "Nunito",
+    "group": "Sans-Serif Pairings",
+    "why": "Nunito has rounded terminals that echo the soft curves of Acme, so a cheerful title and its friendly paragraph feel like one voice.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Acme",
+    "body": "Karla",
+    "group": "Sans-Serif Pairings",
+    "why": "Karla is a slightly quirky grotesque whose wider letters balance the narrow Acme headline and stay legible in dense app copy.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Acme",
+    "body": "Lora",
+    "group": "Serif Pairings",
+    "why": "Lora brings brushed serif curves for longer stories, letting a lively Acme title introduce text that still reads like a book.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Acme",
+    "body": "Atkinson Hyperlegible",
+    "group": "Sans-Serif Pairings",
+    "why": "Atkinson Hyperlegible separates easily confused characters, a sensible base for menus, prices and instructions under a playful title.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Acme",
+    "body": "Rubik",
+    "group": "Sans-Serif Pairings",
+    "why": "Rubik has gently rounded corners and a wide weight range, so buttons, tabs and labels can carry the hierarchy that one Acme style cannot.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "doppio one": {
+  "font": "Doppio One",
+  "page": "https://madegooddesigns.com/doppio-one-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Szymon Celej"
+   ],
+   "added": 2012
+  },
+  "pairs": [
+   {
+    "heading": "Doppio One",
+    "body": "Work Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Work Sans is a plain grotesque with many weights, so it handles paragraphs and bold emphasis while the boxy Doppio One headline sets the tone.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Doppio One",
+    "body": "IBM Plex Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "IBM Plex Sans shares a technical, squared off flavour with Doppio One and adds italics and weights for documentation and dashboards.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Merriweather",
+    "body": "Doppio One",
+    "group": "Serif Pairings",
+    "why": "Merriweather is a sturdy screen serif that makes warm, solid headings, while Doppio One sets short articles and captions in a modern voice.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Bebas Neue",
+    "body": "Doppio One",
+    "group": "Display Pairings",
+    "why": "Bebas Neue is a tall all caps display face that can head a poster or banner, with Doppio One below as compact, readable supporting text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Archivo Black",
+    "body": "Doppio One",
+    "group": "Display Pairings",
+    "why": "Archivo Black is one very heavy grotesque weight, strong enough above Doppio One short copy for product cards, sports pages and promos.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "new amsterdam": {
+  "font": "New Amsterdam",
+  "page": "https://madegooddesigns.com/new-amsterdam-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Vladimir Nikolic"
+   ],
+   "added": 2024
+  },
+  "pairs": [
+   {
+    "heading": "New Amsterdam",
+    "body": "Inter",
+    "group": "Sans-Serif Pairings",
+    "why": "Inter was drawn for interface text, so its open, wide letters handle the paragraphs and labels that a tall poster headline cannot.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "New Amsterdam",
+    "body": "Roboto",
+    "group": "Sans-Serif Pairings",
+    "why": "Roboto offers a familiar neutral voice with many weights, keeping articles and app screens tidy under a bold New Amsterdam title.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "New Amsterdam",
+    "body": "Lora",
+    "group": "Serif Pairings",
+    "why": "Lora adds calligraphic serif curves that soften the straight New Amsterdam strokes, a good balance for magazine and culture pages.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "New Amsterdam",
+    "body": "Barlow",
+    "group": "Sans-Serif Pairings",
+    "why": "Barlow is a slightly rounded grotesque with matching condensed widths, so captions and subheads can bridge headline and body.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "New Amsterdam",
+    "body": "Space Grotesk",
+    "group": "Sans-Serif Pairings",
+    "why": "Space Grotesk has quirky, geometric details that suit the Pop Art angle and give portfolios and tech launches a distinctive body.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "anta": {
+  "font": "Anta",
+  "page": "https://madegooddesigns.com/anta-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Sergej Lebedev"
+   ],
+   "added": 2024
+  },
+  "pairs": [
+   {
+    "heading": "Anta",
+    "body": "Manrope",
+    "group": "Sans-Serif Pairings",
+    "why": "Manrope is a modern sans with slightly squared rounds, so its paragraphs feel related to the constructed Anta headline without copying it.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Anta",
+    "body": "IBM Plex Mono",
+    "group": "Monospace Pairings",
+    "why": "IBM Plex Mono brings fixed width code and data text that suits the engineered Anta look on developer sites and gaming stats.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Anta",
+    "body": "Work Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Work Sans stays neutral and clear in long copy, letting the angular Anta title carry the brand while the text simply reads.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Anta",
+    "body": "Figtree",
+    "group": "Sans-Serif Pairings",
+    "why": "Figtree has friendly geometric forms that warm up the sharp Anta headings, a good fit for consumer apps and startups.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Anta",
+    "body": "Source Serif 4",
+    "group": "Serif Pairings",
+    "why": "Source Serif 4 adds a contemporary serif for articles, contrasting the technical Anta title with a traditional reading texture.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "red rose": {
+  "font": "Red Rose",
+  "page": "https://madegooddesigns.com/red-rose-font-pairings/",
+  "about": {
+   "category": "Display",
+   "designers": [
+    "Jaikishan Patel"
+   ],
+   "added": 2020
+  },
+  "pairs": [
+   {
+    "heading": "Red Rose",
+    "body": "Lora",
+    "group": "Serif Pairings",
+    "why": "Lora has calligraphic serif curves that match the romantic mood of Red Rose, ideal for book blurbs, wedding pages and love stories.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Red Rose",
+    "body": "EB Garamond",
+    "group": "Serif Pairings",
+    "why": "EB Garamond adds classic old style text with a literary feel, good under a Red Rose title for novels, theatre and period drama.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Red Rose",
+    "body": "Libre Franklin",
+    "group": "Sans-Serif Pairings",
+    "why": "Libre Franklin is a clean grotesque with many weights, giving thriller sites, fashion brands and film news a crisp modern body.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Red Rose",
+    "body": "Jost",
+    "group": "Sans-Serif Pairings",
+    "why": "Jost has geometric shapes inspired by classic German sans faces, a sleek contrast for perfume, jewellery and lifestyle brands.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Red Rose",
+    "body": "Spectral",
+    "group": "Serif Pairings",
+    "why": "Spectral is a serif made for screens, comfortable for long articles and reviews under a dramatic Red Rose headline.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "lacquer": {
+  "font": "Lacquer",
+  "page": "https://madegooddesigns.com/lacquer-font-pairings/",
+  "about": {
+   "category": "Display",
+   "designers": [
+    "Niki Polyocan",
+    "Eli Block"
+   ],
+   "added": 2019
+  },
+  "pairs": [
+   {
+    "heading": "Lacquer",
+    "body": "Archivo",
+    "group": "Sans-Serif Pairings",
+    "why": "Archivo has a broad, slightly condensed grotesque frame, so ticket details and line ups stay compact under a wide dripping title.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Lacquer",
+    "body": "Karla",
+    "group": "Sans-Serif Pairings",
+    "why": "Karla brings quirky, open grotesque shapes to band bios and product copy, adding a hint of personality without echoing the paint marks.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Lacquer",
+    "body": "IBM Plex Mono",
+    "group": "Monospace Pairings",
+    "why": "IBM Plex Mono lends a typed, documentary feel to zine credits, set times and price lists placed under the hand painted headline.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Lacquer",
+    "body": "Work Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Work Sans is plain and even at text sizes, a sensible choice for web shops where Lacquer appears only on banners and category names.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Lacquer",
+    "body": "Rubik",
+    "group": "Sans-Serif Pairings",
+    "why": "Rubik has softened corners that suit kids parties and Halloween invitations, toning down the menace of the drips for a family crowd.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "nova flat": {
+  "font": "Nova Flat",
+  "page": "https://madegooddesigns.com/nova-flat-font-pairings/",
+  "about": {
+   "category": "Display",
+   "designers": [
+    "Wojciech Kalinowski"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "Nova Flat",
+    "body": "Titillium Web",
+    "group": "Sans-Serif Pairings",
+    "why": "Titillium Web shares the squared curves and slightly condensed frame, so the family resemblance feels planned rather than accidental.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Nova Flat",
+    "body": "Chakra Petch",
+    "group": "Sans-Serif Pairings",
+    "why": "Chakra Petch has chamfered corners that echo the cut look of the Nova letters, a natural match for esports pages and game HUD labels.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Nova Flat",
+    "body": "Exo 2",
+    "group": "Sans-Serif Pairings",
+    "why": "Exo 2 offers many weights of geometric sans for body copy and buttons, filling the gaps left by the single Nova Flat style.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Nova Flat",
+    "body": "IBM Plex Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "IBM Plex Sans has an engineered, grotesque rhythm that reads cleanly in documentation and dashboards placed beneath a Nova Flat title.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Nova Flat",
+    "body": "Source Sans 3",
+    "group": "Sans-Serif Pairings",
+    "why": "Source Sans 3 is a quiet humanist family for long reads, letting a Nova Flat masthead stay the only unusual shape on the page.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "workbench": {
+  "font": "Workbench",
+  "page": "https://madegooddesigns.com/workbench-font-pairings/",
+  "about": {
+   "category": "Monospace",
+   "designers": [
+    "Jens Kutílek"
+   ],
+   "added": null
+  },
+  "pairs": [
+   {
+    "heading": "Workbench",
+    "body": "Space Grotesk",
+    "group": "Sans-Serif Pairings",
+    "why": "Space Grotesk has quirky, slightly retro details of its own, so feature text sits comfortably next to the pixel headline.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Workbench",
+    "body": "IBM Plex Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "IBM Plex Sans comes from a computing company and reads cleanly in long technical posts about old hardware, emulators and software history.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Workbench",
+    "body": "Atkinson Hyperlegible",
+    "group": "Sans-Serif Pairings",
+    "why": "Atkinson Hyperlegible makes confusable characters distinct, helpful when a retro title sits above instructions people must follow exactly.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Workbench",
+    "body": "Chivo",
+    "group": "Sans-Serif Pairings",
+    "why": "Chivo offers sturdy grotesque shapes and many weights, giving a pixel heading a solid, poster like base for event pages and flyers.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Workbench",
+    "body": "Red Hat Mono",
+    "group": "Monospace Pairings",
+    "why": "Red Hat Mono keeps everything monospaced while swapping the scanlines for smooth outlines, ideal for code blocks under a CRT style title.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "grenze": {
+  "font": "Grenze",
+  "page": "https://madegooddesigns.com/grenze-font-pairings/",
+  "about": {
+   "category": "Serif",
+   "designers": [
+    "Omnibus-Type"
+   ],
+   "added": 2018
+  },
+  "pairs": [
+   {
+    "heading": "Grenze Gotisch",
+    "body": "Grenze",
+    "group": "Sans-Serif Pairings",
+    "why": "Grenze Gotisch is the fuller Blackletter sibling from the same foundry, so headings and paragraphs share proportions while differing in texture.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Chivo",
+    "body": "Grenze",
+    "group": "Sans-Serif Pairings",
+    "why": "Chivo is another Omnibus-Type family; its heavy grotesque headings add width and air above the narrow, dark columns of Grenze text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Oswald",
+    "body": "Grenze",
+    "group": "Display Pairings",
+    "why": "Oswald gives tall, condensed headlines for posters and programmes, echoing the vertical stress of the hybrid letters underneath.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Grenze",
+    "body": "Faustina",
+    "group": "Serif Pairings",
+    "why": "Faustina is an Omnibus-Type text serif built for long reading, letting a black Grenze headline lead into smooth, conventional paragraphs.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Grenze",
+    "body": "Libre Franklin",
+    "group": "Sans-Serif Pairings",
+    "why": "Libre Franklin supplies a neutral grotesque for captions and web copy, keeping all the Blackletter flavour in the Grenze titles above.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "hedvig letters serif": {
+  "font": "Hedvig Letters Serif",
+  "page": "https://madegooddesigns.com/hedvig-letters-serif-font-pairings/",
+  "about": {
+   "category": "Serif",
+   "designers": [
+    "Kanon Foundry",
+    "Alexander Örn",
+    "Tor Weibull",
+    "Hedvig"
+   ],
+   "added": 2023
+  },
+  "pairs": [
+   {
+    "heading": "Hedvig Letters Serif",
+    "body": "Hedvig Letters Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Hedvig Letters Sans is the workhorse sibling made for the same brand, so it shares the deliberately imperfect details of the serif.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Hedvig Letters Serif",
+    "body": "Instrument Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Instrument Sans is a neat, slightly condensed grotesque for interface text, giving short serif headings a crisp, modern base.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Bricolage Grotesque",
+    "body": "Hedvig Letters Serif",
+    "group": "Sans-Serif Pairings",
+    "why": "Bricolage Grotesque has bold, characterful display weights that match the playful irregularity of the serif text running below.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Schibsted Grotesk",
+    "body": "Hedvig Letters Serif",
+    "group": "Sans-Serif Pairings",
+    "why": "Schibsted Grotesk offers sturdy heavy weights for news style headlines, leaving the warmer serif for standfirsts and paragraphs.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Syne",
+    "body": "Hedvig Letters Serif",
+    "group": "Sans-Serif Pairings",
+    "why": "Syne brings wide, experimental display shapes to headlines, a lively contrast for portfolio and culture sites set in the serif.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "mali": {
+  "font": "Mali",
+  "page": "https://madegooddesigns.com/mali-font-pairings/",
+  "about": {
+   "category": "Handwriting",
+   "designers": [
+    "Cadson Demak"
+   ],
+   "added": 2018
+  },
+  "pairs": [
+   {
+    "heading": "Mali",
+    "body": "Sarabun",
+    "group": "Sans-Serif Pairings",
+    "why": "Sarabun is a sober Thai and Latin text face with a formal, document like tone, so a school letter can open warmly in Mali and stay formal below.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Mali",
+    "body": "Noto Sans Thai Looped",
+    "group": "Sans-Serif Pairings",
+    "why": "Noto Sans Thai Looped keeps the head loops that Mali draws by hand, giving parents a printed version of the same Thai letter skeleton.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Mitr",
+    "body": "Mali",
+    "group": "Sans-Serif Pairings",
+    "why": "Mitr has rounded, chunky Thai and Latin strokes that make chapter titles in a children's reader feel bold without looking corporate.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Chonburi",
+    "body": "Mali",
+    "group": "Sans-Serif Pairings",
+    "why": "Chonburi brings high contrast display letters for a festival or fair poster, while Mali lists the games, stalls and times in a friendlier hand.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Kanit",
+    "body": "Mali",
+    "group": "Sans-Serif Pairings",
+    "why": "Kanit offers a squarer, modern Thai sans with many weights, a crisp label system for app buttons above the handwritten lesson text.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "bonbon": {
+  "font": "Bonbon",
+  "page": "https://madegooddesigns.com/bonbon-font-pairings/",
+  "about": {
+   "category": "Handwriting",
+   "designers": [
+    "Cyreal"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "Bonbon",
+    "body": "Lora",
+    "group": "Serif Pairings",
+    "why": "Lora is a brushed contemporary serif with moderate contrast, steady enough for the read aloud pages of a picture book under a Bonbon title.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Bonbon",
+    "body": "Cabin",
+    "group": "Sans-Serif Pairings",
+    "why": "Cabin is a humanist sans with four weights and matching italics, practical for ingredient lists, net weights and small print on a sweet wrapper.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Bonbon",
+    "body": "Quicksand",
+    "group": "Sans-Serif Pairings",
+    "why": "Quicksand has light, round geometric strokes that sit politely inside a greeting card while Bonbon writes the occasion across the front.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Bonbon",
+    "body": "Nunito",
+    "group": "Sans-Serif Pairings",
+    "why": "Nunito softens its terminals, so a bakery or party supply website gets friendly menus and buttons that match the candy tone of the logo text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Bonbon",
+    "body": "Karla",
+    "group": "Sans-Serif Pairings",
+    "why": "Karla is a compact grotesque with a hint of quirk, a tidy body text for blogs and recipe cards when a gentler rounded face feels too sugary.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "slackside one": {
+  "font": "Slackside One",
+  "page": "https://madegooddesigns.com/slackside-one-font-pairings/",
+  "about": {
+   "category": "Handwriting",
+   "designers": [
+    "Maniackers Design"
+   ],
+   "added": 2020
+  },
+  "pairs": [
+   {
+    "heading": "Slackside One",
+    "body": "Klee One",
+    "group": "Script Pairings",
+    "why": "Klee One supplies kanji in a textbook pencil hand, so a fallback character looks written rather than typeset next to Slackside kana.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Slackside One",
+    "body": "Zen Maru Gothic",
+    "group": "Sans-Serif Pairings",
+    "why": "Zen Maru Gothic has soft rounded strokes and full Japanese coverage, a gentle body face for café menus and shop cards with handwritten titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Slackside One",
+    "body": "Kosugi Maru",
+    "group": "Sans-Serif Pairings",
+    "why": "Kosugi Maru is a single weight rounded gothic, simple and friendly for flyers where the title is relaxed and the details stay plain.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Slackside One",
+    "body": "M PLUS Rounded 1c",
+    "group": "Sans-Serif Pairings",
+    "why": "M PLUS Rounded 1c offers seven weights of rounded gothic, useful when a site needs bold buttons and light captions around casual headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Slackside One",
+    "body": "Noto Sans JP",
+    "group": "Sans-Serif Pairings",
+    "why": "Noto Sans JP is a neutral gothic with very broad kanji coverage, the dependable choice for app interfaces and long product descriptions.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "kaisei decol": {
+  "font": "Kaisei Decol",
+  "page": "https://madegooddesigns.com/kaisei-decol-font-pairings/",
+  "about": {
+   "category": "Serif",
+   "designers": [
+    "Font-Kai"
+   ],
+   "added": 2021
+  },
+  "pairs": [
+   {
+    "heading": "Kaisei Decol",
+    "body": "Kaisei Opti",
+    "group": "Serif Pairings",
+    "why": "Kaisei Opti shares the same kanji and star dots but with modern, brighter kana, the combination the Kaisei project itself recommends.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Kaisei Decol",
+    "body": "Zen Kaku Gothic New",
+    "group": "Sans-Serif Pairings",
+    "why": "Zen Kaku Gothic New is an even, contemporary gothic for web text, giving the decorative serif title a clean modern counterpart.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Kaisei Decol",
+    "body": "Noto Sans JP",
+    "group": "Sans-Serif Pairings",
+    "why": "Noto Sans JP has nine weights and very wide coverage, so captions, tables and interface labels stay consistent beneath dotted headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Kaisei Decol",
+    "body": "Shippori Mincho",
+    "group": "Serif Pairings",
+    "why": "Shippori Mincho is a classic text Mincho for long passages, letting a novel or essay open with Decol before settling into quieter serif text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Kaisei Decol",
+    "body": "Zen Maru Gothic",
+    "group": "Sans-Serif Pairings",
+    "why": "Zen Maru Gothic rounds off its strokes, matching the playful side of Decol on menus, children's pages and lifestyle shop labels.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "varela": {
+  "font": "Varela",
+  "page": "https://madegooddesigns.com/varela-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Joe Prince"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "Fraunces",
+    "body": "Varela",
+    "group": "Serif Pairings",
+    "why": "Fraunces has soft, wonky old style curves and a heavy display range, adding warmth above the cool, cut terminals of Varela text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Playfair Display",
+    "body": "Varela",
+    "group": "Serif Pairings",
+    "why": "Playfair Display has sharp contrast and big black weights, a classic magazine headline over plain Varela paragraphs and captions.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Poppins",
+    "body": "Varela",
+    "group": "Sans-Serif Pairings",
+    "why": "Poppins is a geometric sans with nine weights, letting dashboards and landing pages set bold titles while Varela keeps labels light.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Varela",
+    "body": "Lora",
+    "group": "Serif Pairings",
+    "why": "Lora supplies true italics and bold for long articles, while a Varela title keeps the masthead quiet and modern above it.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Varela",
+    "body": "Merriweather",
+    "group": "Serif Pairings",
+    "why": "Merriweather is a sturdy screen serif with a large x-height, comfortable for long reading under airy single weight Varela headings.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
  }
 }
