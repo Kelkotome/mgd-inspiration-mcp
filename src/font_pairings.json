@@ -46161,5 +46161,2244 @@
     "body_gf": true
    }
   ]
+ },
+ "gelasio": {
+  "font": "Gelasio",
+  "page": "https://madegooddesigns.com/gelasio-font-pairings/",
+  "about": {
+   "category": "Serif",
+   "designers": [
+    "Eben Sorkin"
+   ],
+   "added": 2019
+  },
+  "pairs": [
+   {
+    "heading": "Inter",
+    "body": "Gelasio",
+    "group": "Sans-Serif Pairings",
+    "why": "Inter gives neutral, highly legible interface and body text, while Gelasio adds a warm, bookish voice to headlines and quotes.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Work Sans",
+    "body": "Gelasio",
+    "group": "Sans-Serif Pairings",
+    "why": "Work Sans has open, slightly wide shapes that make clear headings and menus beside the calm rhythm of Gelasio paragraphs.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Source Sans 3",
+    "body": "Gelasio",
+    "group": "Sans-Serif Pairings",
+    "why": "Source Sans 3 is a humanist sans with a long range of weights, so headings and labels feel related to the gentle Gelasio text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Montserrat",
+    "body": "Gelasio",
+    "group": "Sans-Serif Pairings",
+    "why": "Montserrat brings bold geometric headings and spaced capitals that contrast cleanly with the transitional detail of Gelasio.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Lato",
+    "body": "Gelasio",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato is warm and balanced in bold weights, giving friendly headings that sit naturally above long Gelasio reading text.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "besley": {
+  "font": "Besley",
+  "page": "https://madegooddesigns.com/besley-font-pairings/",
+  "about": {
+   "category": "Serif",
+   "designers": [
+    "Owen Earl"
+   ],
+   "added": 2021
+  },
+  "pairs": [
+   {
+    "heading": "Besley",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato is a warm, even sans that keeps paragraphs calm and readable under the heavy, bracketed Besley slabs.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Besley",
+    "body": "Work Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Work Sans has open, slightly wide letters that balance the broad Clarendon proportions of Besley in headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Besley",
+    "body": "Karla",
+    "group": "Sans-Serif Pairings",
+    "why": "Karla is a compact grotesque with a little quirk, so it suits body copy beside a vintage slab without looking old.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Besley",
+    "body": "Source Sans 3",
+    "group": "Sans-Serif Pairings",
+    "why": "Source Sans 3 is a clear humanist sans with many weights, giving long text a soft, modern counterpoint to Besley.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Besley",
+    "body": "IBM Plex Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "IBM Plex Sans adds engineered, slightly mechanical shapes that make Besley headlines feel industrial rather than antique.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "caudex": {
+  "font": "Caudex",
+  "page": "https://madegooddesigns.com/caudex-font-pairings/",
+  "about": {
+   "category": "Serif",
+   "designers": [
+    "Nidud"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "Caudex",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato is calm and even, so it carries long paragraphs while Caudex headings bring the manuscript character.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Caudex",
+    "body": "Source Sans 3",
+    "group": "Sans-Serif Pairings",
+    "why": "Source Sans 3 is a clear humanist sans whose calligraphic roots relate quietly to the pen-shaped details of Caudex.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Caudex",
+    "body": "EB Garamond",
+    "group": "Serif Pairings",
+    "why": "EB Garamond is a classic book serif that keeps long text traditional and refined beneath angular Caudex titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Caudex",
+    "body": "Cinzel",
+    "group": "Serif Pairings",
+    "why": "Cinzel adds carved, classical capitals for top-level titles, with Caudex lowercase taking over in subheads and text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Caudex",
+    "body": "Noto Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Noto Sans covers Greek and many other scripts, so it matches the wide language support of Caudex in body text.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "lustria": {
+  "font": "Lustria",
+  "page": "https://madegooddesigns.com/lustria-font-pairings/",
+  "about": {
+   "category": "Serif",
+   "designers": [
+    "MADType"
+   ],
+   "added": 2012
+  },
+  "pairs": [
+   {
+    "heading": "Lustria",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans is neutral, friendly and highly legible, so body text stays clear while Lustria headings stay soft.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Lustria",
+    "body": "Nunito Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Nunito Sans has gently rounded details that echo the soft serifs of Lustria while staying crisp in paragraphs.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Lustria",
+    "body": "Raleway",
+    "group": "Sans-Serif Pairings",
+    "why": "Raleway brings slim, elegant sans letters and many weights, giving a refined frame to Lustria titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Lustria",
+    "body": "Karla",
+    "group": "Sans-Serif Pairings",
+    "why": "Karla is a compact grotesque that reads well at small sizes and adds a slightly modern edge beside Lustria.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Lustria",
+    "body": "Mulish",
+    "group": "Sans-Serif Pairings",
+    "why": "Mulish is a clean, minimalist sans with a wide weight range, so it supplies the bold and light styles Lustria lacks.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "arapey": {
+  "font": "Arapey",
+  "page": "https://madegooddesigns.com/arapey-font-pairings/",
+  "about": {
+   "category": "Serif",
+   "designers": [
+    "Eduardo Tunni"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "Arapey",
+    "body": "Montserrat",
+    "group": "Sans-Serif Pairings",
+    "why": "Montserrat adds clean geometric body text and bold labels, a modern contrast to the soft Bodoni curves of Arapey.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Arapey",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato is warm and even, so paragraphs stay easy to read while Arapey brings elegance to titles and quotes.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Arapey",
+    "body": "Raleway",
+    "group": "Sans-Serif Pairings",
+    "why": "Raleway has slim, stylish letters that suit the refined mood of Arapey in fashion and beauty layouts.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Arapey",
+    "body": "Josefin Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Josefin Sans brings vintage geometric capitals that match the classic, distinguished feel of Arapey headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Arapey",
+    "body": "Work Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Work Sans is open and practical, giving forms, menus and body copy a clear frame under graceful Arapey titles.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "news cycle": {
+  "font": "News Cycle",
+  "page": "https://madegooddesigns.com/news-cycle-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Nathan Willis"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "News Cycle",
+    "body": "Merriweather",
+    "group": "Serif Pairings",
+    "why": "Merriweather is a sturdy screen serif, italic included, so long articles read comfortably under narrow News Cycle headlines.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "News Cycle",
+    "body": "Source Serif 4",
+    "group": "Serif Pairings",
+    "why": "Source Serif 4 has a clear, transitional build and a full family, giving feature text a modern newspaper feel.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "PT Serif",
+    "body": "News Cycle",
+    "group": "Serif Pairings",
+    "why": "PT Serif makes classic serif headlines with wide language support, while News Cycle sets compact, readable text below.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Oswald",
+    "body": "News Cycle",
+    "group": "Display Pairings",
+    "why": "Oswald gives tall, condensed headlines in many weights, with News Cycle as a slightly wider, readable text face below.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Libre Franklin",
+    "body": "News Cycle",
+    "group": "Sans-Serif Pairings",
+    "why": "Libre Franklin brings bold gothic headlines from the same American newspaper tradition, with News Cycle for the copy.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "alexandria": {
+  "font": "Alexandria",
+  "page": "https://madegooddesigns.com/alexandria-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Mohamed Gaber",
+    "Julieta Ulanovsky"
+   ],
+   "added": 2022
+  },
+  "pairs": [
+   {
+    "heading": "Alexandria",
+    "body": "Montserrat",
+    "group": "Sans-Serif Pairings",
+    "why": "Montserrat is the Latin design Alexandria was drawn to accompany, so bilingual pages share one geometric voice.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Alexandria",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans gives calm, highly legible English body text under bold Alexandria headings in either script.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Alexandria",
+    "body": "Noto Naskh Arabic",
+    "group": "Serif Pairings",
+    "why": "Noto Naskh Arabic is a traditional text style, so long Arabic reading stays comfortable beneath geometric titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Alexandria",
+    "body": "Amiri",
+    "group": "Serif Pairings",
+    "why": "Amiri adds classical Naskh calligraphy to body text, a rich contrast to the clean modern lines of Alexandria.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Alexandria",
+    "body": "Lora",
+    "group": "Serif Pairings",
+    "why": "Lora is a soft contemporary serif that sets English articles with warmth under strong Alexandria headlines.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "actor": {
+  "font": "Actor",
+  "page": "https://madegooddesigns.com/actor-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Thomas Junold"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "Actor",
+    "body": "Merriweather",
+    "group": "Serif Pairings",
+    "why": "Merriweather adds sturdy, bold serif headings that sit well above the tall, open lowercase of Actor.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Actor",
+    "body": "Montserrat",
+    "group": "Sans-Serif Pairings",
+    "why": "Montserrat brings heavy geometric headings and capitals, a clear step up from the light, single-weight Actor text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Actor",
+    "body": "Playfair Display",
+    "group": "Serif Pairings",
+    "why": "Playfair Display gives high-contrast editorial headlines, a dramatic counterpoint to the plain shapes of Actor.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Actor",
+    "body": "Oswald",
+    "group": "Display Pairings",
+    "why": "Oswald provides tall condensed headings in many weights, echoing the vertical feel of the Actor x-height.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Actor",
+    "body": "Roboto Slab",
+    "group": "Serif Pairings",
+    "why": "Roboto Slab offers sturdy slab headings with several weights, adding structure above the clean Actor body text.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "tajawal": {
+  "font": "Tajawal",
+  "page": "https://madegooddesigns.com/tajawal-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Boutros Fonts",
+    "Mourad Boutros",
+    "Soulaf Khalifeh"
+   ],
+   "added": 2018
+  },
+  "pairs": [
+   {
+    "heading": "Tajawal",
+    "body": "Poppins",
+    "group": "Sans-Serif Pairings",
+    "why": "Poppins shares the geometric build of Tajawal, so English text and labels feel like the same family.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Tajawal",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato is warm and balanced in long English text, softening the strict geometry of Tajawal headlines.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Tajawal",
+    "body": "Noto Naskh Arabic",
+    "group": "Serif Pairings",
+    "why": "Noto Naskh Arabic gives traditional, comfortable Arabic reading text beneath clean Tajawal headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Tajawal",
+    "body": "Amiri",
+    "group": "Serif Pairings",
+    "why": "Amiri adds classical calligraphic texture to Arabic body text, a rich contrast with geometric Tajawal titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Tajawal",
+    "body": "Roboto",
+    "group": "Sans-Serif Pairings",
+    "why": "Roboto is a familiar interface sans that sits easily beside Tajawal in bilingual apps and dashboards.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "almarai": {
+  "font": "Almarai",
+  "page": "https://madegooddesigns.com/almarai-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Boutros Fonts",
+    "Mourad Boutros"
+   ],
+   "added": 2019
+  },
+  "pairs": [
+   {
+    "heading": "Open Sans",
+    "body": "Almarai",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans is a highly legible Latin sans that shares the open, friendly feel of Almarai in English text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Nunito Sans",
+    "body": "Almarai",
+    "group": "Sans-Serif Pairings",
+    "why": "Nunito Sans has softly rounded details that match the gentle curves of Almarai in bilingual interfaces.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Tajawal",
+    "body": "Almarai",
+    "group": "Sans-Serif Pairings",
+    "why": "Tajawal, from the same foundry, gives crisper geometric headlines in more weights above Almarai text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Montserrat",
+    "body": "Almarai",
+    "group": "Sans-Serif Pairings",
+    "why": "Montserrat adds bold geometric English headlines that contrast clearly with calm Almarai paragraphs.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Amiri",
+    "body": "Almarai",
+    "group": "Serif Pairings",
+    "why": "Amiri sets classical Arabic headings and quotes, with Almarai keeping the reading text modern and clear.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "cantarell": {
+  "font": "Cantarell",
+  "page": "https://madegooddesigns.com/cantarell-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Dave Crossland"
+   ],
+   "added": 2010
+  },
+  "pairs": [
+   {
+    "heading": "Merriweather",
+    "body": "Cantarell",
+    "group": "Serif Pairings",
+    "why": "Merriweather adds sturdy, readable serif headlines that give authority to pages set in soft Cantarell text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Playfair Display",
+    "body": "Cantarell",
+    "group": "Serif Pairings",
+    "why": "Playfair Display brings high-contrast editorial headings, a sharp contrast to the rounded, even Cantarell texture.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Montserrat",
+    "body": "Cantarell",
+    "group": "Sans-Serif Pairings",
+    "why": "Montserrat gives bold geometric headings and capitals that feel modern above friendly Cantarell paragraphs.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Roboto Slab",
+    "body": "Cantarell",
+    "group": "Serif Pairings",
+    "why": "Roboto Slab provides solid slab headlines in several weights that suit technical docs set in Cantarell.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Lora",
+    "body": "Cantarell",
+    "group": "Serif Pairings",
+    "why": "Lora is a warm contemporary serif with brushed curves that gives Cantarell pages a gentle literary tone.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "allerta": {
+  "font": "Allerta",
+  "page": "https://madegooddesigns.com/allerta-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Matt McInerney"
+   ],
+   "added": 2010
+  },
+  "pairs": [
+   {
+    "heading": "Allerta",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans is neutral and very legible, so long text stays calm while Allerta handles headings and labels.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Allerta",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato is warm and even in paragraphs, softening the practical, signage character of Allerta headlines.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Allerta",
+    "body": "Merriweather",
+    "group": "Serif Pairings",
+    "why": "Merriweather gives sturdy serif body text that contrasts clearly with the plain, distinct Allerta letters.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Allerta",
+    "body": "PT Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "PT Sans is a humanist sans made for public signs and text, sharing the practical spirit of Allerta.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Allerta",
+    "body": "Source Serif 4",
+    "group": "Serif Pairings",
+    "why": "Source Serif 4 is a clear text serif with a full family, giving reports and guides readable paragraphs.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "gruppo": {
+  "font": "Gruppo",
+  "page": "https://madegooddesigns.com/gruppo-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Vernon Adams"
+   ],
+   "added": 2010
+  },
+  "pairs": [
+   {
+    "heading": "Gruppo",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato has warm, even weights that keep paragraphs readable under thin, airy Gruppo titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Gruppo",
+    "body": "Raleway",
+    "group": "Sans-Serif Pairings",
+    "why": "Raleway shares the elegant, slim geometry of Gruppo but adds real text weights for body copy.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Gruppo",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans gives clear, neutral text that lets the minimal Gruppo headline stay the only special element.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Gruppo",
+    "body": "Lora",
+    "group": "Serif Pairings",
+    "why": "Lora adds a soft serif body texture, a warm contrast to the cool, architectural Gruppo letters.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Gruppo",
+    "body": "Montserrat",
+    "group": "Sans-Serif Pairings",
+    "why": "Montserrat brings geometric body text and bolder labels that relate to the wide, round Gruppo shapes.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "sarabun": {
+  "font": "Sarabun",
+  "page": "https://madegooddesigns.com/sarabun-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Suppakit Chalermlarp"
+   ],
+   "added": 2013
+  },
+  "pairs": [
+   {
+    "heading": "Kanit",
+    "body": "Sarabun",
+    "group": "Sans-Serif Pairings",
+    "why": "Kanit gives bold, modern Thai and Latin headlines, a lively contrast to the formal Sarabun text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Prompt",
+    "body": "Sarabun",
+    "group": "Sans-Serif Pairings",
+    "why": "Prompt has loopless Thai and geometric Latin in many weights, making clean headings over Sarabun paragraphs.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Mitr",
+    "body": "Sarabun",
+    "group": "Sans-Serif Pairings",
+    "why": "Mitr offers friendly, rounded Thai and Latin headlines that soften pages set in Sarabun.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Montserrat",
+    "body": "Sarabun",
+    "group": "Sans-Serif Pairings",
+    "why": "Montserrat gives strong geometric English headings for bilingual sites where Thai body text uses Sarabun.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Merriweather",
+    "body": "Sarabun",
+    "group": "Serif Pairings",
+    "why": "Merriweather adds sturdy serif English headings that suit academic and government pages in Sarabun.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "fugaz one": {
+  "font": "Fugaz One",
+  "page": "https://madegooddesigns.com/fugaz-one-font-pairings/",
+  "about": {
+   "category": "Display",
+   "designers": [
+    "LatinoType"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "Fugaz One",
+    "body": "Roboto",
+    "group": "Sans-Serif Pairings",
+    "why": "Roboto is a neutral, upright interface sans that steadies pages under the fast, slanted Fugaz One headlines.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Fugaz One",
+    "body": "Barlow",
+    "group": "Sans-Serif Pairings",
+    "why": "Barlow has slightly rounded, road-sign shapes that suit sporty and automotive themes beside Fugaz One.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Fugaz One",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans gives clear, friendly body text so energetic Fugaz One titles stay the focus.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Fugaz One",
+    "body": "Rubik",
+    "group": "Sans-Serif Pairings",
+    "why": "Rubik has rounded corners that echo the soft geometry of Fugaz One while staying upright and readable.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Fugaz One",
+    "body": "Exo 2",
+    "group": "Sans-Serif Pairings",
+    "why": "Exo 2 is a technical sans with many weights that suits gaming and motor pages under Fugaz One logos.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "atomic age": {
+  "font": "Atomic Age",
+  "page": "https://madegooddesigns.com/atomic-age-font-pairings/",
+  "about": {
+   "category": "Display",
+   "designers": [
+    "James Grieshaber"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "Atomic Age",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans is neutral and highly legible, so paragraphs stay calm under the flared, chrome-badge Atomic Age titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Atomic Age",
+    "body": "Roboto",
+    "group": "Sans-Serif Pairings",
+    "why": "Roboto has a slightly mechanical skeleton that echoes the engineered side of Atomic Age in body text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Atomic Age",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato is warm and balanced, softening the technical feel of Atomic Age for friendly retail and food pages.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Atomic Age",
+    "body": "Bitter",
+    "group": "Serif Pairings",
+    "why": "Bitter adds a sturdy slab serif text face that suits vintage editorial layouts with Atomic Age headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Atomic Age",
+    "body": "Barlow",
+    "group": "Sans-Serif Pairings",
+    "why": "Barlow has slightly rounded, road-sign shapes that match the automotive theme of Atomic Age.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "aldrich": {
+  "font": "Aldrich",
+  "page": "https://madegooddesigns.com/aldrich-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "MADType"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "Aldrich",
+    "body": "Roboto",
+    "group": "Sans-Serif Pairings",
+    "why": "Roboto is a clean interface sans that keeps text readable under squared, technical Aldrich headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Aldrich",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans gives friendly, open body text that softens the industrial Aldrich letterforms.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Aldrich",
+    "body": "Source Sans 3",
+    "group": "Sans-Serif Pairings",
+    "why": "Source Sans 3 is a humanist sans with many weights, a calm contrast to the square Aldrich shapes.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Aldrich",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato is warm and even in paragraphs, balancing the hard edges of Aldrich titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Aldrich",
+    "body": "Merriweather",
+    "group": "Serif Pairings",
+    "why": "Merriweather adds sturdy serif body text for blogs and reports with technical Aldrich headings.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "share tech": {
+  "font": "Share Tech",
+  "page": "https://madegooddesigns.com/share-tech-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Carrois Apostrophe"
+   ],
+   "added": 2012
+  },
+  "pairs": [
+   {
+    "heading": "Share Tech",
+    "body": "Roboto",
+    "group": "Sans-Serif Pairings",
+    "why": "Roboto is a clean, slightly mechanical sans that keeps interface text readable under squared Share Tech titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Share Tech",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans gives open, friendly paragraphs that soften the hard-edged Share Tech letters.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Share Tech",
+    "body": "Exo 2",
+    "group": "Sans-Serif Pairings",
+    "why": "Exo 2 is a futuristic sans with many weights that keeps the sci-fi mood going in body text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Share Tech",
+    "body": "IBM Plex Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "IBM Plex Sans has engineered details and a full family that suit technical documentation with Share Tech headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Share Tech",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato is warm and balanced in long text, a friendly counterpoint to the cool, square Share Tech titles.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "quantico": {
+  "font": "Quantico",
+  "page": "https://madegooddesigns.com/quantico-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "MADType"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "Quantico",
+    "body": "Roboto",
+    "group": "Sans-Serif Pairings",
+    "why": "Roboto is a clean, slightly mechanical sans that keeps text calm under angular Quantico titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Quantico",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans gives friendly, open body text that balances the hard angles of Quantico.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Quantico",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato is warm and rounded in paragraphs, a soft counterpoint to chamfered Quantico headlines.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Quantico",
+    "body": "Barlow",
+    "group": "Sans-Serif Pairings",
+    "why": "Barlow has slightly rounded, road-sign shapes that suit rugged outdoor and sports themes with Quantico.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Quantico",
+    "body": "PT Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "PT Sans is a practical humanist sans that keeps guides and manuals readable under Quantico headings.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "goldman": {
+  "font": "Goldman",
+  "page": "https://madegooddesigns.com/goldman-font-pairings/",
+  "about": {
+   "category": "Display",
+   "designers": [
+    "Jaikishan Patel"
+   ],
+   "added": 2020
+  },
+  "pairs": [
+   {
+    "heading": "Goldman",
+    "body": "Roboto",
+    "group": "Sans-Serif Pairings",
+    "why": "Roboto is a neutral interface sans that keeps text clean under wide, cinematic Goldman titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Goldman",
+    "body": "Exo 2",
+    "group": "Sans-Serif Pairings",
+    "why": "Exo 2 has a futuristic, technical feel that continues the sci-fi mood of Goldman in body text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Goldman",
+    "body": "Barlow",
+    "group": "Sans-Serif Pairings",
+    "why": "Barlow is a low-contrast sans with many widths, a good match for sports and action posters.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Goldman",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans gives friendly, highly legible paragraphs so the dramatic Goldman headline stands alone.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Goldman",
+    "body": "Titillium Web",
+    "group": "Sans-Serif Pairings",
+    "why": "Titillium Web adds a slightly technical, squared text face that echoes the geometry of Goldman.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "doto": {
+  "font": "Doto",
+  "page": "https://madegooddesigns.com/doto-font-pairings/",
+  "about": {
+   "category": "Sans Serif",
+   "designers": [
+    "Óliver Lalan"
+   ],
+   "added": 2024
+  },
+  "pairs": [
+   {
+    "heading": "Doto",
+    "body": "Inter",
+    "group": "Sans-Serif Pairings",
+    "why": "Inter is a neutral screen sans with tabular figures, so interface text stays clear beside dotted Doto headlines.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Doto",
+    "body": "Space Grotesk",
+    "group": "Sans-Serif Pairings",
+    "why": "Space Grotesk has quirky, technical details that suit the retro-digital mood of Doto in modern product pages.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Doto",
+    "body": "JetBrains Mono",
+    "group": "Monospace Pairings",
+    "why": "JetBrains Mono is a readable coding monospace that shares the fixed-width logic of the Doto grid.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Doto",
+    "body": "IBM Plex Mono",
+    "group": "Monospace Pairings",
+    "why": "IBM Plex Mono adds engineered monospace text that suits terminals, receipts and data under Doto titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Doto",
+    "body": "Manrope",
+    "group": "Sans-Serif Pairings",
+    "why": "Manrope is a modern geometric sans that keeps marketing copy clean under playful Doto display lines.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "azeret mono": {
+  "font": "Azeret Mono",
+  "page": "https://madegooddesigns.com/azeret-mono-font-pairings/",
+  "about": {
+   "category": "Monospace",
+   "designers": [
+    "Displaay",
+    "Martin Vácha"
+   ],
+   "added": 2021
+  },
+  "pairs": [
+   {
+    "heading": "Azeret Mono",
+    "body": "Inter",
+    "group": "Sans-Serif Pairings",
+    "why": "Inter is a neutral screen sans that carries documentation while Azeret Mono gives headings an operating-system edge.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Azeret Mono",
+    "body": "Manrope",
+    "group": "Sans-Serif Pairings",
+    "why": "Manrope has clean geometric shapes that make product copy feel modern under bold monospaced titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Azeret Mono",
+    "body": "IBM Plex Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "IBM Plex Sans adds an engineered proportional text face that sits naturally beside monolinear Azeret Mono.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Azeret Mono",
+    "body": "Space Grotesk",
+    "group": "Sans-Serif Pairings",
+    "why": "Space Grotesk has quirky technical details that suit creative studios using Azeret Mono for headlines.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Azeret Mono",
+    "body": "Fraunces",
+    "group": "Serif Pairings",
+    "why": "Fraunces brings soft, characterful serif body text, a striking contrast to precise, bold Azeret Mono headlines.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "cousine": {
+  "font": "Cousine",
+  "page": "https://madegooddesigns.com/cousine-font-pairings/",
+  "about": {
+   "category": "Monospace",
+   "designers": [
+    "Steve Matteson"
+   ],
+   "added": 2010
+  },
+  "pairs": [
+   {
+    "heading": "Tinos",
+    "body": "Cousine",
+    "group": "Serif Pairings",
+    "why": "Tinos comes from the same designer and matches Times New Roman widths, making a consistent, portable document set.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Arimo",
+    "body": "Cousine",
+    "group": "Sans-Serif Pairings",
+    "why": "Arimo, also by Steve Matteson, matches Arial widths and gives clean sans headings above Cousine code.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Inter",
+    "body": "Cousine",
+    "group": "Sans-Serif Pairings",
+    "why": "Inter gives crisp, modern headings and interface text while Cousine handles code blocks and terminal output.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Roboto Slab",
+    "body": "Cousine",
+    "group": "Serif Pairings",
+    "why": "Roboto Slab adds sturdy slab headings with a typewriter flavour that suits Cousine screenplays and notes.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Source Sans 3",
+    "body": "Cousine",
+    "group": "Sans-Serif Pairings",
+    "why": "Source Sans 3 is a humanist sans that makes friendly headings and prose beside technical Cousine text.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "metamorphous": {
+  "font": "Metamorphous",
+  "page": "https://madegooddesigns.com/metamorphous-font-pairings/",
+  "about": {
+   "category": "Display",
+   "designers": [
+    "James Grieshaber"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "Metamorphous",
+    "body": "EB Garamond",
+    "group": "Serif Pairings",
+    "why": "EB Garamond is a classic book serif that keeps long text calm and old-world under ornate Metamorphous titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Metamorphous",
+    "body": "Cardo",
+    "group": "Serif Pairings",
+    "why": "Cardo is a scholarly old-style serif with wide language support, a natural match for medieval themes.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Metamorphous",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato gives clean, modern paragraphs so game and event pages stay readable beneath fantasy headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Metamorphous",
+    "body": "Crimson Text",
+    "group": "Serif Pairings",
+    "why": "Crimson Text is a readable book serif in the old-style tradition that suits lore pages and fiction.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Metamorphous",
+    "body": "Alegreya",
+    "group": "Serif Pairings",
+    "why": "Alegreya has a calligraphic rhythm that echoes the lively, mixed shapes of Metamorphous in body text.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "comic relief": {
+  "font": "Comic Relief",
+  "page": "https://madegooddesigns.com/comic-relief-font-pairings/",
+  "about": {
+   "category": "Display",
+   "designers": [
+    "Jeff Davis"
+   ],
+   "added": 2025
+  },
+  "pairs": [
+   {
+    "heading": "Fredoka",
+    "body": "Comic Relief",
+    "group": "Sans-Serif Pairings",
+    "why": "Fredoka has rounded, bold shapes that make friendly headlines above casual Comic Relief text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Baloo 2",
+    "body": "Comic Relief",
+    "group": "Sans-Serif Pairings",
+    "why": "Baloo 2 adds chunky, cheerful headings in many weights that suit children's pages with Comic Relief.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Lilita One",
+    "body": "Comic Relief",
+    "group": "Sans-Serif Pairings",
+    "why": "Lilita One gives bold, condensed display titles for posters, with Comic Relief for the readable details.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Comic Relief",
+    "body": "Nunito",
+    "group": "Sans-Serif Pairings",
+    "why": "Nunito is a rounded sans that keeps paragraphs tidy under informal Comic Relief headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Comic Relief",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans gives neutral, readable body text so playful Comic Relief headings feel light rather than childish.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "love ya like a sister": {
+  "font": "Love Ya Like A Sister",
+  "page": "https://madegooddesigns.com/love-ya-like-a-sister-font-pairings/",
+  "about": {
+   "category": "Display",
+   "designers": [
+    "Kimberly Geswein"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "Love Ya Like A Sister",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans is neutral and very legible, so body text stays calm under rough, playful hand-lettered headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Love Ya Like A Sister",
+    "body": "Nunito",
+    "group": "Sans-Serif Pairings",
+    "why": "Nunito has rounded terminals that keep the friendly tone of Love Ya Like A Sister in paragraphs.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Love Ya Like A Sister",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato is warm and balanced, giving a tidy reading texture that lets the distressed headings stand out.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Love Ya Like A Sister",
+    "body": "Quicksand",
+    "group": "Sans-Serif Pairings",
+    "why": "Quicksand is a light, rounded geometric sans that suits craft and kids' projects with chalky titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Love Ya Like A Sister",
+    "body": "Merriweather",
+    "group": "Serif Pairings",
+    "why": "Merriweather adds a sturdy serif body text for blogs where a rough hand-lettered title sets the mood.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "fredericka the great": {
+  "font": "Fredericka the Great",
+  "page": "https://madegooddesigns.com/fredericka-the-great-font-pairings/",
+  "about": {
+   "category": "Display",
+   "designers": [
+    "Tart Workshop"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "Fredericka the Great",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato gives solid, warm body text that grounds the loose, sketchy outlines of Fredericka the Great.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Fredericka the Great",
+    "body": "Josefin Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Josefin Sans has vintage geometric shapes that suit the preppy, classic side of the hand-drawn capitals.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Fredericka the Great",
+    "body": "Lora",
+    "group": "Serif Pairings",
+    "why": "Lora is a soft contemporary serif that keeps menus and stories readable under chalkboard-style titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Fredericka the Great",
+    "body": "Raleway",
+    "group": "Sans-Serif Pairings",
+    "why": "Raleway brings slim, elegant sans letters that complement the light, drawn strokes in invitations.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Fredericka the Great",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans is neutral and highly legible, so practical details stay clear beneath decorative headings.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "chango": {
+  "font": "Chango",
+  "page": "https://madegooddesigns.com/chango-font-pairings/",
+  "about": {
+   "category": "Display",
+   "designers": [
+    "Fontstage"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "Chango",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans keeps paragraphs neutral and readable, giving the heavy Chango headlines room to shout.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Chango",
+    "body": "Roboto",
+    "group": "Sans-Serif Pairings",
+    "why": "Roboto is a clean, compact sans that handles menus, prices and details under fat Chango titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Chango",
+    "body": "Nunito",
+    "group": "Sans-Serif Pairings",
+    "why": "Nunito has rounded terminals that echo the plump curves of Chango while staying light enough for text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Chango",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato is warm and even, balancing the humour of Chango with calm, friendly body copy.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Chango",
+    "body": "Rubik",
+    "group": "Sans-Serif Pairings",
+    "why": "Rubik has slightly rounded corners and sturdy weights that suit playful food and toy brands with Chango.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "anybody": {
+  "font": "Anybody",
+  "page": "https://madegooddesigns.com/anybody-font-pairings/",
+  "about": {
+   "category": "Display",
+   "designers": [
+    "Tyler Finck"
+   ],
+   "added": 2022
+  },
+  "pairs": [
+   {
+    "heading": "Anybody",
+    "body": "Inter",
+    "group": "Sans-Serif Pairings",
+    "why": "Inter is a neutral screen sans that keeps text calm under stretched or condensed Anybody headlines.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Anybody",
+    "body": "Work Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Work Sans has open, slightly wide letters that sit comfortably beside expanded Anybody titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Anybody",
+    "body": "IBM Plex Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "IBM Plex Sans adds engineered details that suit the technical, Eurostile-like side of Anybody.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Anybody",
+    "body": "DM Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "DM Sans is a low-contrast geometric sans that gives product copy a clean, modern finish.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Anybody",
+    "body": "Space Grotesk",
+    "group": "Sans-Serif Pairings",
+    "why": "Space Grotesk has quirky details that match the 90s, techno attitude of Anybody in creative projects.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "balsamiq sans": {
+  "font": "Balsamiq Sans",
+  "page": "https://madegooddesigns.com/balsamiq-sans-font-pairings/",
+  "about": {
+   "category": "Display",
+   "designers": [
+    "Michael Angeles"
+   ],
+   "added": 2020
+  },
+  "pairs": [
+   {
+    "heading": "Balsamiq Sans",
+    "body": "Inter",
+    "group": "Sans-Serif Pairings",
+    "why": "Inter gives clean, finished interface text that contrasts clearly with sketchy Balsamiq Sans headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Balsamiq Sans",
+    "body": "Nunito",
+    "group": "Sans-Serif Pairings",
+    "why": "Nunito has rounded terminals that keep the friendly, approachable tone of Balsamiq Sans in paragraphs.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Balsamiq Sans",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans is neutral and very legible, so long explanations stay calm under hand-drawn titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Balsamiq Sans",
+    "body": "Patrick Hand",
+    "group": "Script Pairings",
+    "why": "Patrick Hand is a neat handwriting font that suits whiteboard-style notes alongside Balsamiq Sans titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Balsamiq Sans",
+    "body": "Work Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Work Sans is open and practical, giving workshop materials and docs a tidy frame for sketchy headings.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "petit formal script": {
+  "font": "Petit Formal Script",
+  "page": "https://madegooddesigns.com/petit-formal-script-font-pairings/",
+  "about": {
+   "category": "Handwriting",
+   "designers": [
+    "Impallari Type"
+   ],
+   "added": 2012
+  },
+  "pairs": [
+   {
+    "heading": "Petit Formal Script",
+    "body": "Cormorant Garamond",
+    "group": "Serif Pairings",
+    "why": "Cormorant Garamond is a refined Garamond-style serif whose fine detail matches the elegance of the script.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Petit Formal Script",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato is warm and even, keeping details and body text clear under graceful Petit Formal Script titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Petit Formal Script",
+    "body": "Raleway",
+    "group": "Sans-Serif Pairings",
+    "why": "Raleway brings slim, stylish sans letters that suit fashion, beauty and wedding layouts with the script.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Petit Formal Script",
+    "body": "Lora",
+    "group": "Serif Pairings",
+    "why": "Lora is a soft, readable serif that gives menus and stories a gentle literary tone under formal headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Petit Formal Script",
+    "body": "Montserrat",
+    "group": "Sans-Serif Pairings",
+    "why": "Montserrat adds clean geometric text and spaced capitals, a modern contrast to the classic script.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "marck script": {
+  "font": "Marck Script",
+  "page": "https://madegooddesigns.com/marck-script-font-pairings/",
+  "about": {
+   "category": "Handwriting",
+   "designers": [
+    "Denis Masharov"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "Marck Script",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans is neutral and highly legible, so body text stays calm under lively felt-tip Marck Script headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Marck Script",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato is warm and balanced, matching the friendly, welcoming tone the script is designed for.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Marck Script",
+    "body": "PT Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "PT Sans covers Cyrillic too, so bilingual Latin and Cyrillic pages stay consistent beneath the script.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Marck Script",
+    "body": "Merriweather",
+    "group": "Serif Pairings",
+    "why": "Merriweather adds sturdy serif body text that grounds the quick, slanted strokes of Marck Script.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Marck Script",
+    "body": "Montserrat",
+    "group": "Sans-Serif Pairings",
+    "why": "Montserrat brings clean geometric text and labels, a modern frame for a handwritten logo or headline.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "mrs saint delafield": {
+  "font": "Mrs Saint Delafield",
+  "page": "https://madegooddesigns.com/mrs-saint-delafield-font-pairings/",
+  "about": {
+   "category": "Handwriting",
+   "designers": [
+    "Sudtipos"
+   ],
+   "added": 2012
+  },
+  "pairs": [
+   {
+    "heading": "Mrs Saint Delafield",
+    "body": "Cormorant Garamond",
+    "group": "Serif Pairings",
+    "why": "Cormorant Garamond has fine, classical detail that matches the vintage elegance of the signature script.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Mrs Saint Delafield",
+    "body": "Playfair Display",
+    "group": "Serif Pairings",
+    "why": "Playfair Display gives high-contrast serif text and subheads that suit luxury and editorial layouts.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Mrs Saint Delafield",
+    "body": "Raleway",
+    "group": "Sans-Serif Pairings",
+    "why": "Raleway brings slim, refined sans letters that keep pages modern beneath sweeping script names.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Mrs Saint Delafield",
+    "body": "Josefin Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Josefin Sans has vintage geometric capitals that echo the classic, mid-century mood of the script.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Mrs Saint Delafield",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato is warm and balanced, so practical details stay clear under an elegant signature heading.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "oleo script": {
+  "font": "Oleo Script",
+  "page": "https://madegooddesigns.com/oleo-script-font-pairings/",
+  "about": {
+   "category": "Display",
+   "designers": [
+    "soytutype fonts"
+   ],
+   "added": 2012
+  },
+  "pairs": [
+   {
+    "heading": "Oleo Script",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato is warm and balanced, so menus and product details stay clear under cheerful, brush-like headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Oleo Script",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans gives neutral, highly legible text that lets the retro Oleo Script lettering stand out.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Oleo Script",
+    "body": "Roboto",
+    "group": "Sans-Serif Pairings",
+    "why": "Roboto is a compact, clean sans that handles labels and prices beside bold Oleo Script logos.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Oleo Script",
+    "body": "Lora",
+    "group": "Serif Pairings",
+    "why": "Lora adds a soft serif body texture that suits bakeries, cafés and book jackets with Oleo Script titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Oleo Script",
+    "body": "Nunito",
+    "group": "Sans-Serif Pairings",
+    "why": "Nunito has rounded terminals that echo the soft curves of Oleo Script in friendly family brands.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "just another hand": {
+  "font": "Just Another Hand",
+  "page": "https://madegooddesigns.com/just-another-hand-font-pairings/",
+  "about": {
+   "category": "Handwriting",
+   "designers": [
+    "Astigmatic"
+   ],
+   "added": 2010
+  },
+  "pairs": [
+   {
+    "heading": "Just Another Hand",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans is neutral and highly legible, so body text stays calm under narrow, casual handwritten headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Just Another Hand",
+    "body": "Roboto",
+    "group": "Sans-Serif Pairings",
+    "why": "Roboto is a compact, clean sans that matches the space-saving habit of Just Another Hand in interfaces.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Just Another Hand",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato is warm and even, giving friendly paragraphs that suit the relaxed brush lettering.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Just Another Hand",
+    "body": "Merriweather",
+    "group": "Serif Pairings",
+    "why": "Merriweather adds sturdy serif body text that grounds quick handwritten titles on blogs.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Just Another Hand",
+    "body": "Oswald",
+    "group": "Display Pairings",
+    "why": "Oswald gives condensed, structured text for labels and prices that shares the narrow proportions.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "sriracha": {
+  "font": "Sriracha",
+  "page": "https://madegooddesigns.com/sriracha-font-pairings/",
+  "about": {
+   "category": "Handwriting",
+   "designers": [
+    "Cadson Demak"
+   ],
+   "added": 2015
+  },
+  "pairs": [
+   {
+    "heading": "Sriracha",
+    "body": "Sarabun",
+    "group": "Sans-Serif Pairings",
+    "why": "Sarabun is a familiar looped Thai text face that keeps long Thai reading easy under casual Sriracha headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Sriracha",
+    "body": "Prompt",
+    "group": "Sans-Serif Pairings",
+    "why": "Prompt has clean loopless Thai and geometric Latin, so bilingual pages stay modern under handwritten titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Sriracha",
+    "body": "Kanit",
+    "group": "Sans-Serif Pairings",
+    "why": "Kanit gives sturdy loopless Thai and Latin text and labels that balance the soft Sriracha strokes.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Sriracha",
+    "body": "Nunito",
+    "group": "Sans-Serif Pairings",
+    "why": "Nunito has rounded terminals that match the friendly marker feel of Sriracha in English body text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Sriracha",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans gives neutral, highly legible English text so the casual Sriracha headings stand out.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "nanum pen script": {
+  "font": "Nanum Pen Script",
+  "page": "https://madegooddesigns.com/nanum-pen-script-font-pairings/",
+  "about": {
+   "category": "Handwriting",
+   "designers": [
+    "Sandoll Communication"
+   ],
+   "added": null
+  },
+  "pairs": [
+   {
+    "heading": "Nanum Pen Script",
+    "body": "Nanum Gothic",
+    "group": "Sans-Serif Pairings",
+    "why": "Nanum Gothic comes from the same Nanum family and gives clean Korean body text beneath handwritten titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Nanum Pen Script",
+    "body": "Noto Sans KR",
+    "group": "Sans-Serif Pairings",
+    "why": "Noto Sans KR offers a full weight range for Korean interfaces and long text under friendly pen headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Nanum Pen Script",
+    "body": "Nanum Myeongjo",
+    "group": "Serif Pairings",
+    "why": "Nanum Myeongjo adds an elegant Korean serif text face, a calm contrast to the casual pen strokes.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Nanum Pen Script",
+    "body": "Gowun Dodum",
+    "group": "Sans-Serif Pairings",
+    "why": "Gowun Dodum has soft, rounded Korean letters that keep the warm tone of Nanum Pen Script in paragraphs.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Nanum Pen Script",
+    "body": "Nunito",
+    "group": "Sans-Serif Pairings",
+    "why": "Nunito gives rounded, friendly English text that matches the handwritten mood for Latin content.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "bad script": {
+  "font": "Bad Script",
+  "page": "https://madegooddesigns.com/bad-script-font-pairings/",
+  "about": {
+   "category": "Handwriting",
+   "designers": [
+    "Gaslight"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "Bad Script",
+    "body": "PT Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "PT Sans covers Cyrillic and Latin, so bilingual body text stays consistent under casual Bad Script headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Bad Script",
+    "body": "Lora",
+    "group": "Serif Pairings",
+    "why": "Lora is a soft serif with Cyrillic support that gives stories and blogs a warm, readable text face.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Bad Script",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans is neutral, very legible and covers Cyrillic, so details stay clear beneath handwritten titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Bad Script",
+    "body": "Raleway",
+    "group": "Sans-Serif Pairings",
+    "why": "Raleway brings slim, elegant sans letters that suit the light, flowing strokes of Bad Script.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Bad Script",
+    "body": "Josefin Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Josefin Sans adds vintage geometric capitals for dates and labels on cards and invitations.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "playpen sans": {
+  "font": "Playpen Sans",
+  "page": "https://madegooddesigns.com/playpen-sans-font-pairings/",
+  "about": {
+   "category": "Handwriting",
+   "designers": [
+    "TypeTogether",
+    "Laura Meseguer",
+    "Veronika Burian",
+    "José Scaglione",
+    "Kostas Bartsokas",
+    "Vera Evstafieva",
+    "Tom Grace",
+    "Yorlmar Campos"
+   ],
+   "added": 2023
+  },
+  "pairs": [
+   {
+    "heading": "Playpen Sans",
+    "body": "Lexend",
+    "group": "Sans-Serif Pairings",
+    "why": "Lexend was designed with reading proficiency in mind, so it keeps classroom text clear under friendly headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Playpen Sans",
+    "body": "Atkinson Hyperlegible",
+    "group": "Sans-Serif Pairings",
+    "why": "Atkinson Hyperlegible has very distinct letters that help readers beside the handwritten Playpen Sans titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Playpen Sans",
+    "body": "Nunito",
+    "group": "Sans-Serif Pairings",
+    "why": "Nunito has rounded terminals that keep the soft, child-friendly tone of Playpen Sans in paragraphs.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Playpen Sans",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans gives neutral, highly legible body text for parent letters and school websites.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Playpen Sans",
+    "body": "Andika",
+    "group": "Sans-Serif Pairings",
+    "why": "Andika was made for beginning readers, with clear, simple letters that suit stories and instructions under Playpen Sans.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "delius": {
+  "font": "Delius",
+  "page": "https://madegooddesigns.com/delius-font-pairings/",
+  "about": {
+   "category": "Handwriting",
+   "designers": [
+    "Natalia Raices"
+   ],
+   "added": 2011
+  },
+  "pairs": [
+   {
+    "heading": "Delius",
+    "body": "Nunito",
+    "group": "Sans-Serif Pairings",
+    "why": "Nunito has rounded terminals that match the round-marker strokes of Delius in friendly body text.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Delius",
+    "body": "Open Sans",
+    "group": "Sans-Serif Pairings",
+    "why": "Open Sans is neutral and very legible, so long text stays calm under comic-style Delius headings.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Delius",
+    "body": "Quicksand",
+    "group": "Sans-Serif Pairings",
+    "why": "Quicksand is a light, rounded geometric sans that suits playful, airy pages with Delius titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Delius",
+    "body": "Lato",
+    "group": "Sans-Serif Pairings",
+    "why": "Lato is warm and balanced, giving a tidy reading texture beside the casual marker lettering.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Delius",
+    "body": "Comic Neue",
+    "group": "Script Pairings",
+    "why": "Comic Neue gives neat, comic-style dialogue and body text, a lighter companion to Delius titles and captions.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "modak": {
+  "font": "Modak",
+  "page": "https://madegooddesigns.com/modak-font-pairings/",
+  "about": {
+   "category": "Display",
+   "designers": [
+    "Ek Type"
+   ],
+   "added": 2015
+  },
+  "pairs": [
+   {
+    "heading": "Modak",
+    "body": "Mukta",
+    "group": "Sans-Serif Pairings",
+    "why": "Mukta comes from the same Ek Type collective and gives clean Devanagari and Latin body text in many weights.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Modak",
+    "body": "Hind",
+    "group": "Sans-Serif Pairings",
+    "why": "Hind is a practical Devanagari and Latin sans built for interfaces, keeping details clear under plump titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Modak",
+    "body": "Poppins",
+    "group": "Sans-Serif Pairings",
+    "why": "Poppins covers Devanagari and Latin with geometric shapes that look tidy beside the round Modak letters.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Modak",
+    "body": "Baloo 2",
+    "group": "Sans-Serif Pairings",
+    "why": "Baloo 2, also from Ek Type, adds rounded Devanagari and Latin subheads that share the friendly mood.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Modak",
+    "body": "Nunito",
+    "group": "Sans-Serif Pairings",
+    "why": "Nunito gives rounded, friendly English text for Latin-only pages with Modak headlines.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
+ },
+ "bagel fat one": {
+  "font": "Bagel Fat One",
+  "page": "https://madegooddesigns.com/bagel-fat-one-font-pairings/",
+  "about": {
+   "category": "Display",
+   "designers": [
+    "Kyungwon Kim",
+    "JAMO"
+   ],
+   "added": 2023
+  },
+  "pairs": [
+   {
+    "heading": "Bagel Fat One",
+    "body": "Noto Sans KR",
+    "group": "Sans-Serif Pairings",
+    "why": "Noto Sans KR has a full weight range for Korean text and interfaces, keeping details clear under heavy titles.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Bagel Fat One",
+    "body": "Gowun Dodum",
+    "group": "Sans-Serif Pairings",
+    "why": "Gowun Dodum has soft, rounded Hangul that keeps the friendly mood of Bagel Fat One in paragraphs.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Bagel Fat One",
+    "body": "Nanum Gothic",
+    "group": "Sans-Serif Pairings",
+    "why": "Nanum Gothic is a familiar Korean web sans that handles menus and descriptions beneath bold headlines.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Bagel Fat One",
+    "body": "Nunito",
+    "group": "Sans-Serif Pairings",
+    "why": "Nunito gives rounded, friendly English text that matches the cute, bakery-inspired look in Latin.",
+    "heading_gf": true,
+    "body_gf": true
+   },
+   {
+    "heading": "Bagel Fat One",
+    "body": "Poppins",
+    "group": "Sans-Serif Pairings",
+    "why": "Poppins adds clean geometric English text and labels that organise pages around chunky headlines.",
+    "heading_gf": true,
+    "body_gf": true
+   }
+  ]
  }
 }

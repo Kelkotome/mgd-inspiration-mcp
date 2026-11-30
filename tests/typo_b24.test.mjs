@@ -49,9 +49,10 @@ try {
   //    Sunrise stays held (fontKey() strips the stop word "for"), so it must still be absent.
   const MCP_HELD = new Set([]);
   ok(!("waiting for the sunrise" in DATA), "Waiting for the Sunrise: still held out of the data");
-  const plan = JSON.parse(fs.readFileSync(path.join(BUNDLE, "fonts-b24", "src", "plan.json"), "utf8")).filter((r) => r.kind === "pairing" && !("held" in r) && !MCP_HELD.has(r.title)).map((r) => ({ ...r, batch: "fonts-b24" }));
+  // typo-b24 commit 2: B5's 42 live pairing guides were never added to this data (typo-b2b4 -> typo-b6 skipped fonts-b5); caught up here
+  const plan = ["fonts-b24", "fonts-b5"].flatMap((b) => JSON.parse(fs.readFileSync(path.join(BUNDLE, b, "src", "plan.json"), "utf8")).filter((r) => r.kind === "pairing" && !("held" in r) && !MCP_HELD.has(r.title)).map((r) => ({ ...r, batch: b })));
   const NEW = plan.length;
-  ok(NEW > 0, `fonts-b24: ${NEW} pairing rows`);
+  ok(NEW > 0, `fonts-b24 + fonts-b5: ${NEW} pairing rows`);
   ok(Object.keys(DATA).length === Object.keys(BASE_DATA).length + NEW, `${Object.keys(BASE_DATA).length} + ${NEW} guide fonts (got ${Object.keys(DATA).length})`);
   ok(Object.keys(DATA).filter((k) => !(k in BASE_DATA)).length === NEW, `${NEW} new keys`);
   const pairs = Object.values(DATA).reduce((a, v) => a + v.pairs.length, 0);
@@ -100,7 +101,8 @@ try {
   // typo-b24: guide answers that change on purpose. Playfair (alias of Playfair Display) is its own 2023 family with its own B24 guide;
   // Geomini (was prefix Geom), Send Flowers (was prefix Sen) and Bodoni Moda SC (was Bodoni, now Bodoni Moda) were in-word / shorter prefix matches.
   const INTENDED = { "Playfair": "exact Playfair", "Geomini": "!Geom", "Send Flowers": "!Sen", "Bodoni Moda SC": "prefix Bodoni Moda" };
-  const NEW_NOT_EXACT = new Set(["Slabo 13px", "BIZ UDGothic", "Radio Canada Big"]);   // the only queries a new guide may answer by alias / prefix
+  const NEW_NOT_EXACT = new Set(["Slabo 13px", "BIZ UDGothic", "Radio Canada Big",   // B24
+    "Allerta Stencil", "Delius Swash Caps", "Delius Unicase", "Oleo Script Swash Caps", "Playpen Sans Arabic", "Playpen Sans Deva", "Playpen Sans Hebrew", "Playpen Sans Thai"]);   // B5 style / script cuts   // the only queries a new guide may answer by alias / prefix
   const changed = {};
   for (const q of names) {
     const b = baseFP({ font: q }), c = fontPairing({ font: q });

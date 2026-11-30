@@ -21,5 +21,12 @@ merge origin, abort on conflict, tests, ff push, rollback id to deploy-bundle-20
 - Tests: `tests/typo_b24.test.mjs` ok (1,695 assertions, BASE 2014386); `tests/fp_r2.test.mjs` ok (Playfair expectation updated); fp_partner ok; app_feed 41 ok.
 - Expected failure: `tests/typo_b23.test.mjs` (pins B23 behaviour: flags the 3 prefix fixes above), same pattern as earlier batch tests.
 
+## Commit 2: B5 catch-up (separate commit, revert it alone if unwanted)
+- B5's 42 pairing guides (deploy-bundle-2026-11-25/fonts-b5: Gelasio, Share Tech, Atomic Age, Sriracha, Bagel Fat One...) are live but were never in
+  this data (history goes typo-b2b4 7b5afce -> typo-b6 8c54472). Added with the same builder: **845 -> 887 fonts, 4,374 -> 4,584 pairs**; all 42 pages are in site_urls.json.
+- New fold-in answers from B5 guides (variant/prefix): Allerta Stencil -> Allerta, Delius Swash Caps / Delius Unicase -> Delius, Oleo Script Swash Caps -> Oleo Script,
+  Playpen Sans Arabic / Deva / Hebrew / Thai -> Playpen Sans.
+- Tests after commit 2: typo_b24 ok 2,188 assertions (B24 + B5 rows); fp_r2 ok 27,993 (887 fonts / 4,584 pairs); fp_partner ok; app_feed 41 ok.
+
 ## Rollback
 `npx wrangler rollback $(cat ../deploy-bundle-2026-11-25/typo_b24_prev_version)`; locally `git revert -m 1 <merge sha>`.
