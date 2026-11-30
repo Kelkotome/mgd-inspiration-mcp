@@ -54,6 +54,8 @@ const ALIASES = {
   trajanpro: "trajan", trajanpro3: "trajan",
   // typo-b24 (30-Nov-2026): fold-ins named in the B24 guides' "Also covers" notes (same design, other size / spacing cut)
   slabo13px: "slabo27px", bizudgothic: "bizudpgothic",
+  // typo-b25 (30-Nov-2026): fold-in named in the B25 Wix Madefor Display guide's "Also covers" note (text-size companion)
+  wixmadefortext: "wixmadefordisplay",
 };
 // MCP r4: a Noto family for another script ("Noto Sans Thai", "Noto Serif Devanagari", "Noto Sans HK") is not stretched to the Latin or
 // another script's Noto entry by the prefix step: different script, different pairing advice. Only a display cut of the same family is.
