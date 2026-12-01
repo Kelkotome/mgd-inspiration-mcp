@@ -16,12 +16,12 @@ const GRID_SLUG = { graph: "graph-paper", engineering: "graph-paper", hex: "grap
 export const TOOL_DEFS = [
   {
     name: "get_paper_sizes",
-    description: "Use when a print layout, PDF, CSS @page rule or design-app frame needs a real paper size: sourced dimensions of ISO A/B (ISO 216), C/DL envelopes, US (Letter, Legal, Tabloid…), ANSI A–E, Arch, JIS B and photo print sizes in mm, cm, inches, points or pixels at any DPI, with a CSS @page snippet, a frame size, and an optional comparison of two sizes (difference, fits-inside, scale to fit). Accepts names (A4, us letter, jis b5, #10) or dimensions (8.5x11, 210 x 297 mm).",
+    description: "Use when a print layout, PDF, CSS @page rule or design-app frame needs a real paper size: sourced dimensions of ISO A/B (ISO 216), C/DL envelopes, US (Letter, Legal, Tabloid…), ANSI A–E, Arch, JIS B, photo print sizes and nominal newspaper pages (broadsheet, Berliner, tabloid) in mm, cm, inches, points or pixels at any DPI, with a CSS @page snippet, a frame size, and an optional comparison of two sizes (difference, fits-inside, scale to fit). Accepts names (A4, us letter, jis b5, #10) or dimensions (8.5x11, 210 x 297 mm).",
     inputSchema: {
       type: "object",
       properties: {
         query: { type: "string", description: "A size name or dimensions, e.g. 'A4', 'letter', 'jis b5', '8.5x11', '21 x 29.7 cm'. Free text also searches (e.g. 'envelope')." },
-        family: { type: "string", description: "Filter by family, e.g. 'ISO A', 'ISO B', 'ISO C', 'US', 'ANSI', 'Arch', 'JIS B', 'Photo', 'Envelope'." },
+        family: { type: "string", description: "Filter by family, e.g. 'ISO A', 'ISO B', 'ISO C', 'US', 'ANSI', 'Arch', 'JIS B', 'Photo', 'Envelope', 'Newspaper'." },
         unit: { type: "string", enum: ["mm", "cm", "in", "pt", "px"], description: "Unit for the table (default mm)." },
         dpi: { type: "number", minimum: 36, maximum: 2400, description: "DPI for px (default 300)." },
         orientation: { type: "string", enum: ["portrait", "landscape"], description: "Default portrait." },

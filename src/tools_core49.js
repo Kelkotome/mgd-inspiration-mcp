@@ -360,9 +360,10 @@ const G = {};
     kuhn: { title: 'Markus Kuhn, International standard paper sizes (University of Cambridge)', url: 'https://www.cl.cam.ac.uk/~mgk25/iso-paper.html' },
     asme: { title: 'ASME Y14.1-2020, Decimal Inch Drawing Sheet Size and Format', url: 'https://webstore.ansi.org/standards/asme/asmey142020' },
     jis: { title: 'JIS P 0138, Processed writing paper and printed matter: trimmed sizes (Japanese B series; dimensions as listed in PWG 5101.1)', url: 'https://ftp.pwg.org/pub/pwg/candidates/cs-pwgmsn20-20130328-5101.1.pdf' },
-    csspage: { title: 'W3C CSS Paged Media Module Level 3, page-size keywords', url: 'https://www.w3.org/TR/css-page-3/#typedef-page-size-page-size' }
+    csspage: { title: 'W3C CSS Paged Media Module Level 3, page-size keywords', url: 'https://www.w3.org/TR/css-page-3/#typedef-page-size-page-size' },
+    news: { title: 'Newspaper format (nominal page sizes; no single standard, trims vary by press and publisher)', url: 'https://en.wikipedia.org/wiki/Newspaper_format' }
   };
-  var FAMILIES = ['ISO A', 'ISO B', 'ISO C', 'US', 'ANSI', 'Arch', 'JIS B', 'Photo', 'Envelope'];
+  var FAMILIES = ['ISO A', 'ISO B', 'ISO C', 'US', 'ANSI', 'Arch', 'JIS B', 'Photo', 'Envelope', 'Newspaper'];
 
   // [id, name, family, series, w, h, unit, source_id, common_use, aliases, css keyword]
   var A_USE = { '4a0': 'Oversize posters (DIN 476; not in ISO 216)', '2a0': 'Oversize posters (DIN 476; not in ISO 216)', a0: 'Technical drawings, large posters', a1: 'Posters, flip charts, technical drawings',
@@ -385,7 +386,7 @@ const G = {};
   JB.forEach(function (r) { var n = +r[0].slice(1), id = 'jis-b' + n; ROWS_RAW.push([id, 'JIS ' + r[0], 'JIS B', 'JIS P 0138 B', r[1], r[2], 'mm', 'jis', J_USE[n] || (n < 4 ? 'Posters (Japan)' : 'Small cards, labels (Japan)'), ['jis b' + n, 'b' + n + ' jis', 'jb' + n, 'b' + n + ' (jis)'], n === 5 ? 'JIS-B5' : n === 4 ? 'JIS-B4' : null]); });
   ROWS_RAW.push(['letter', 'US Letter', 'US', 'North American', 8.5, 11, 'in', 'pwg', 'Letters, documents, printer paper (US, Canada, Mexico, Philippines and others)', ['us letter', 'letter size', 'letter paper', 'na letter'], 'letter']);
   ROWS_RAW.push(['legal', 'US Legal', 'US', 'North American', 8.5, 14, 'in', 'pwg', 'Contracts and legal documents (North America)', ['us legal', 'legal size'], 'legal']);
-  ROWS_RAW.push(['tabloid', 'Tabloid', 'US', 'North American', 11, 17, 'in', 'pwg', 'Newsletters, menus, small posters; same sheet as Ledger and ANSI B', ['11x17'], 'ledger']);
+  ROWS_RAW.push(['tabloid', 'Tabloid', 'US', 'North American', 11, 17, 'in', 'pwg', 'Newsletters, menus, small posters; same sheet as Ledger and ANSI B. Also the usual tabloid (compact) newspaper page, about half a broadsheet', ['11x17', 'tabloid newspaper', 'compact newspaper', 'half broadsheet'], 'ledger']);
   ROWS_RAW.push(['ledger', 'Ledger', 'US', 'North American', 17, 11, 'in', 'pwg', 'Tabloid turned landscape: spreadsheets, accounting. Note: the CSS ledger keyword is 11 x 17 in portrait', [], null]);
   ROWS_RAW.push(['executive', 'Executive', 'US', 'North American', 7.25, 10.5, 'in', 'pwg', 'Stationery, memos. Varies: some older lists give 7.5 x 10 in', ['us executive'], null]);
   ROWS_RAW.push(['half-letter', 'Half Letter (Statement)', 'US', 'North American', 5.5, 8.5, 'in', 'pwg', 'Planners, booklets, invoices: a Letter sheet folded in half', ['statement', 'invoice', 'half letter', 'memo'], null]);
@@ -402,6 +403,13 @@ const G = {};
   ROWS_RAW.push(['photo-13x18cm', '13 x 18 cm photo', 'Photo', 'Photo print', 130, 180, 'mm', 'pwg', 'Photo prints (close to 5 x 7 in)', ['13x18', '13x18cm'], null]);
   ROWS_RAW.push(['photo-20x30cm', '20 x 30 cm photo', 'Photo', 'Photo print', 200, 300, 'mm', 'pwg', 'Large photo prints (2:3, same shape as a 35 mm frame)', ['20x30', '20x30cm'], null]);
   ROWS_RAW.push(['dl', 'DL envelope', 'Envelope', 'ISO 269', 110, 220, 'mm', 'pwg', 'Envelope for A4 folded in thirds', ['dl envelope', 'dle'], null]);
+  // Newspaper formats: nominal page sizes. There is no single standard; check the trim with your printer.
+  var N_NOTE = ' Nominal: no single standard, so confirm the trim with your printer.';
+  ROWS_RAW.push(['broadsheet', 'Broadsheet', 'Newspaper', 'Newspaper', 597, 749, 'mm', 'news', 'Traditional full-size newspaper page (about 23.5 x 29.5 in).' + N_NOTE, ['broadsheet newspaper', 'broadsheet paper', 'full size newspaper', 'newspaper'], null]);
+  ROWS_RAW.push(['broadsheet-us', 'US broadsheet (12 in web)', 'Newspaper', 'Newspaper', 12, 22.75, 'in', 'news', 'Common modern US broadsheet page after the move to narrower 12 in widths; others run 11 to 12.5 in wide.' + N_NOTE, ['us broadsheet', 'american broadsheet'], null]);
+  ROWS_RAW.push(['nordic', 'Nordic', 'Newspaper', 'Newspaper', 400, 570, 'mm', 'news', 'Newspaper page used in Scandinavia and parts of Europe.' + N_NOTE, ['nordic newspaper'], null]);
+  ROWS_RAW.push(['rhenish', 'Rhenish', 'Newspaper', 'Newspaper', 350, 520, 'mm', 'news', 'Newspaper page used in Germany, Switzerland and Italy (between Berliner and Nordic).' + N_NOTE, ['rhenish newspaper', 'rheinisch'], null]);
+  ROWS_RAW.push(['berliner', 'Berliner (midi)', 'Newspaper', 'Newspaper', 315, 470, 'mm', 'news', 'Mid-size newspaper page (Le Monde, formerly The Guardian).' + N_NOTE, ['berliner newspaper', 'midi'], null]);
   ROWS_RAW.push(['envelope-10', '#10 envelope', 'Envelope', 'North American', 4.125, 9.5, 'in', 'pwg', 'US business envelope for Letter folded in thirds', ['#10', 'no 10', 'number 10', 'com 10', 'commercial 10', '10 envelope'], null]);
 
   function r2(v, d) { var m = Math.pow(10, d); return Math.round(v * m + (v >= 0 ? 1e-9 : -1e-9)) / m; }

@@ -264,6 +264,12 @@ function imageSize(a) {
       return ok(`${a.width || "?"} × ${a.height || "?"} ${unit} at ${dpi} DPI = ${w || "?"} × ${h || "?"} px${w && h ? ` (${r2(w * h / 1e6)} MP, ${ratio(w, h)})` : ""}.\n\nResize photos to an exact print size with the DPI tag set: ${T}/image-resizer/`);
     }
     if (preset) return ok(`${preset[1]}: ${preset[2]} × ${preset[3]} px (${ratio(preset[2], preset[3])}).${MGDResize45.PRESET_DPI[preset[0]] ? ` Prints at ${MGDResize45.PRESET_DPI[preset[0]]} DPI.` : ""}\n\nPass source_width and source_height to get the crop or padding for your image. Resize free in the browser: ${T}/image-resizer/`);
+    // Only a target size given (e.g. {width:960,height:540}): describe that size instead of failing.
+    const tw = int(a.width, 0, 0, 100000), th = int(a.height, 0, 0, 100000);
+    if (tw && th && mode !== "percent") {
+      const tp = MGDResize45.printSize(tw, th, dpi);
+      return ok(`${tw} × ${th} px: ${ratio(tw, th)} aspect, ${r2(tw * th / 1e6)} MP. Printed at ${dpi} DPI: ${r2(tp.in[0])} × ${r2(tp.in[1])} in = ${r2(tp.cm[0])} × ${r2(tp.cm[1])} cm.\n\nNo source image size was given, so no crop or padding was worked out. To resize an image to ${tw} × ${th}, pass its current size as source_width and source_height along with this width and height (fit: contain, cover, pad or stretch). Resize free in the browser: ${T}/image-resizer/`);
+    }
     return err("Pass source_width and source_height (or mode 'print' with width/height to convert a print size to pixels).");
   }
   const o = { mode, unit, dpi, pct: numIn(a.percent, 100, 0.1, 10000), lock: a.lock_aspect !== false, noEnlarge: !!a.no_enlarge, fit: ["contain", "cover", "pad", "stretch"].includes(a.fit) ? a.fit : preset ? "cover" : "contain" };
