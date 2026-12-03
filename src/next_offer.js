@@ -20,7 +20,7 @@ export const NEXT_STEP_MODE = "palette";
 // suggestion (names check_contrast / get_font_pairing with real values, zero extra calls); search_ui_screens also names
 // check_contrast + get_font_pairing (index.js reads CROSS_HINT_MODE). "off" = the 8-Nov behaviour exactly (palette line only).
 // ROLLBACK: set "off" and redeploy (or `git revert` the cross-tool-hints-r1 commit). mcp_report.py counts the 2nd-tool rate.
-export const CROSS_HINT_MODE = "on";
+export const CROSS_HINT_MODE = "off"; // 04-Dec-2026: r1 off: 2nd-tool rate fell (ui_screens 37.2→27.4%, design_inspiration 22.8→19.2%)
 
 export const OFFER_TOOLS = new Set(["search_design_inspiration", "browse_inspiration_by_theme", "search_museum_art", "search_annual_reports"]);
 // Calls that count as "following" the offer in mcp_report.py (kept in sync there).
