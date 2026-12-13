@@ -316,6 +316,12 @@ function contrastPairs(pairs, target) {
 }
 
 function contrast(a) {
+  // 13-Dec-2026: two calls arrived with no recognised colour field; accept the common alternative names
+  a = { ...(a || {}) };
+  const pick = (...ks) => { for (const k of ks) if (a[k] != null && a[k] !== "") return a[k]; return undefined; };
+  if (!a.foreground) a.foreground = pick("fg", "text", "text_color", "textColor", "foreground_color", "foregroundColor", "color", "colour");
+  if (!a.background) a.background = pick("bg", "background_color", "backgroundColor", "bg_color", "surface");
+  if (!a.colors) a.colors = pick("colours", "palette", "swatches");
   const target = [3, 4.5, 7].includes(Number(a.target)) ? Number(a.target) : 4.5;
   const yes = (b) => (b ? "✅ pass" : "❌ fail");
   const pairs = pairList(a.pairs) || pairList(a.colors);
@@ -326,6 +332,7 @@ function contrast(a) {
     let two = colorList(one, 3);
     if (two.length < 2 && typeof one === "string") two = one.split(/\s*(?:\/|\||\bon\b|\bvs\.?\b|\s)\s*/i).map((t) => t.trim()).filter(Boolean);
     if (two.length === 2) { a = { ...a, foreground: two[0], background: two[1] }; }
+    else if (two.length === 1 && !a.colors && !pairs) a = { ...a, colors: [two[0]] }; // one colour only → white + black check below
   }
   if (a.foreground && a.background) {
     let c;

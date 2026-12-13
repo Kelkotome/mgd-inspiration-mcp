@@ -91,6 +91,26 @@ function fmtRow(r, unit, dpi, o) {
   const c = MGDPaperSizes.convert(r, unit, { dpi, orientation: o });
   return `| ${r.name} | ${r.family} | ${c.text} | ${r.common_use || ""} |`;
 }
+function customPaper(d, unit, dpi, o) {
+  const r = (v, p) => Math.round(v * 10 ** p) / 10 ** p;
+  let w = d.w, h = d.h; if ((o === "landscape" && w < h) || (o === "portrait" && w > h)) [w, h] = [h, w];
+  const win = w / 25.4, hin = h / 25.4, pxw = Math.round(win * dpi), pxh = Math.round(hin * dpi);
+  const src = `${r(d.a, 2)} × ${r(d.b, 2)} ${d.unit}${d.guessed ? " (unit guessed)" : ""}`;
+  // nearest listed size by shape and area, so the caller knows the closest stock sheet
+  const cw = Math.min(w, h), ch = Math.max(w, h);
+  const near = MGDPaperSizes.find({}).map((s) => ({ s, dist: Math.abs(Math.log(Math.min(s.w_mm, s.h_mm) / cw)) + Math.abs(Math.log(Math.max(s.w_mm, s.h_mm) / ch)) })).sort((x, y) => x.dist - y.dist)[0];
+  const fits = !!near && Math.min(near.s.w_mm, near.s.h_mm) >= cw && Math.max(near.s.w_mm, near.s.h_mm) >= ch;
+  const conv = { mm: [r(w, 1), r(h, 1)], cm: [r(w / 10, 2), r(h / 10, 2)], in: [r(win, 3), r(hin, 3)], pt: [r(win * 72, 2), r(hin * 72, 2)], px: [pxw, pxh] }[unit];
+  const parts = [
+    `**Custom size ${src}**, not a listed standard sheet: ${r(w, 1)} × ${r(h, 1)} mm = ${r(win, 3)} × ${r(hin, 3)} in = ${r(win * 72, 2)} × ${r(hin * 72, 2)} pt (${o}). At ${dpi} DPI: ${pxw} × ${pxh} px. Aspect ${r(ch / cw, 3)}:1.`,
+    unit !== "mm" ? `In ${unit}: ${conv[0]} × ${conv[1]} ${unit}${unit === "px" ? " at " + dpi + " DPI" : ""}.` : "",
+    "CSS:\n" + fence("css", `@page {\n  size: ${r(w, 2)}mm ${r(h, 2)}mm;\n}`),
+    near ? `Nearest listed size: ${near.s.name} (${near.s.w_mm} × ${near.s.h_mm} mm)${fits ? ", which this fits inside" : ""}.` : "",
+    `Full chart with scaled comparison: ${T}/paper-sizes/`,
+  ].filter(Boolean);
+  return ok(parts.join("\n\n"), { custom: { w_mm: r(w, 2), h_mm: r(h, 2), w_in: r(win, 4), h_in: r(hin, 4), w_pt: r(win * 72, 2), h_pt: r(hin * 72, 2), px: { w: pxw, h: pxh, dpi }, unit_given: d.unit, unit_guessed: d.guessed },
+    nearest: near ? { id: near.s.id, name: near.s.name, w_mm: near.s.w_mm, h_mm: near.s.h_mm, fits_inside: fits } : null, sizes: [], compare: null });
+}
 function paperSizes(a) {
   const unit = ["mm", "cm", "in", "pt", "px"].includes(a.unit) ? a.unit : "mm";
   const dpi = Number.isFinite(Number(a.dpi)) ? Math.max(36, Math.min(2400, Number(a.dpi))) : 300;
@@ -98,6 +118,8 @@ function paperSizes(a) {
   const q = str(a.query, 80).trim(), fam = str(a.family, 30).trim();
   const exact = q ? MGDPaperSizes.get(q) : null;
   let rows = exact && !fam ? [exact] : MGDPaperSizes.find({ query: exact ? "" : q, family: fam || undefined, limit: int(a.limit, 20, 1, 80) });
+  // 13-Dec-2026: dimensions that are not a listed size ("70 x 100 cm" poster) → describe the custom size instead of failing
+  if (!rows.length && q && !fam) { const d = MGDPaperSizes.parseDims(q); if (d && d.w > 0 && d.h > 0 && d.w <= 20000 && d.h <= 20000) return customPaper(d, unit, dpi, o); }
   if (!rows.length && q) return err(`No paper size matches "${q}". Try a name (A4, letter, legal, tabloid, jis b5, #10, 4x6) or dimensions like 8.5x11 or 210 x 297 mm.`);
   if (!rows.length) rows = MGDPaperSizes.find({ limit: int(a.limit, 20, 1, 80) });
   const parts = [];

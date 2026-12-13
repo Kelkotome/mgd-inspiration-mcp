@@ -81,11 +81,19 @@ function banner(a) {
     if (!BAN[a.preset]) return err("preset must be one of: " + Object.keys(BAN).join(", ") + " (or give width and height, or omit both for the size table).");
     [W, H, name] = BAN[a.preset]; if (a.preset === "rollup") kind = "rollup"; if (a.preset === "pole") kind = "pole";
   } else {
-    const unit = str(a.unit || "ft", 4);
-    if (!TO_IN[unit]) return err("unit must be ft, in, cm or m.");
+    let unit = str(a.unit || "ft", 6); if (unit === "pixels" || unit === "pixel") unit = "px";
+    // 13-Dec-2026: artwork pixels are accepted (converted at dpi, default 100) — a caller sent 1512×256 "in" meaning px
+    const pxDpi = unit === "px" ? (fin(a.dpi) && num(a.dpi) >= 20 && num(a.dpi) <= 300 ? num(a.dpi) : 100) : 0;
+    if (!TO_IN[unit] && unit !== "px") return err("unit must be ft, in, cm, m or px (artwork pixels, converted at dpi, default 100).");
     if (!(fin(a.width) && fin(a.height))) return err("give a preset (" + Object.keys(BAN).join(", ") + ") or width and height.");
-    W = num(a.width) * TO_IN[unit]; H = num(a.height) * TO_IN[unit];
-    if (!(W >= 6 && H >= 6 && W <= 1200 && H <= 1200)) return err("width and height must each be 6 in to 100 ft.");
+    const f = unit === "px" ? 1 / pxDpi : TO_IN[unit];
+    W = num(a.width) * f; H = num(a.height) * f;
+    if (!(W >= 6 && H >= 6 && W <= 1200 && H <= 1200)) {
+      const big = Math.max(num(a.width), num(a.height));
+      const hint = unit !== "px" && big > 1200 / f ? ` ${r2(num(a.width))} × ${r2(num(a.height))} ${unit} is ${r2(W / 12)} × ${r2(H / 12)} ft. If these are pixels, pass unit "px" (printed at dpi, default 100); for a web or social banner image use get_screen_sizes or image_size_calculator instead.` : "";
+      const pxHint = unit === "px" ? ` ${r2(num(a.width))} × ${r2(num(a.height))} px at ${pxDpi} dpi prints at ${r2(W)} × ${r2(H)} in. For a web or social banner image use get_screen_sizes or image_size_calculator instead; for print, give the banner size in ft, in, cm or m.` : "";
+      return err("width and height must each be 6 in to 100 ft." + hint + pxHint);
+    }
     name = `${r2(num(a.width))} × ${r2(num(a.height))} ${unit} banner`;
   }
   if (a.spacing !== undefined && !(fin(a.spacing) && num(a.spacing) >= 6 && num(a.spacing) <= 60)) return err("spacing must be 6-60 in.");
@@ -202,7 +210,7 @@ export const TOOL_DEFS = [
       properties: {
         preset: { type: "string", enum: Object.keys(BAN) },
         width: { type: "number" }, height: { type: "number" },
-        unit: { type: "string", enum: ["ft", "in", "cm", "m"], description: "For width/height (default ft)." },
+        unit: { type: "string", enum: ["ft", "in", "cm", "m", "px"], description: "For width/height (default ft). px = artwork pixels, printed at dpi (default 100)." },
         spacing: { type: "number", description: "Grommet spacing, in (6-60, default 24)." },
         dpi: { type: "number", description: "20-300 (default: both 100 and 150)." },
       },

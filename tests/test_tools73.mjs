@@ -86,4 +86,11 @@ for (const [n, a] of [["get_brochure_panels", { fold: "gate" }], ["get_brochure_
 for (const a of [{ product: "canvas", size: "7x7" }, { product: "polo", area: "pocket" }]) { const q = await call("get_mockup_print_area", a); t(`unknown key lists every option: ${JSON.stringify(a)}`, !q.isError && /every option is listed/.test(txt(q)) && q.structuredContent.areas.length > 1, txt(q).slice(0, 160)); }
 t("unknown tool → isError", (await call("nope", {})).isError === true);
 
+// 13-Dec-2026 MCP failed-call log: 1512×256 "in" (meant px) → px unit accepted; out-of-range errors explain
+r = await call("get_banner_spec", { width: 7200, height: 3600, unit: "px" });
+t("banner px unit: 7200×3600 px @100 dpi = 72×36 in", !r.isError && /72 × 36 in/.test(txt(r)), txt(r).slice(0, 200));
+r = await call("get_banner_spec", { width: 1512, height: 256, unit: "in" });
+t("banner 1512 in → error suggests px", r.isError && /pass unit "px"/.test(txt(r)) && /126 × 21.33 ft/.test(txt(r)), txt(r));
+r = await call("get_banner_spec", { width: 1512, height: 256, unit: "px" });
+t("banner tiny px → error gives printed inches", r.isError && /15.12 × 2.56 in/.test(txt(r)), txt(r));
 console.log(`\n${ok} passed, ${fail} failed`); process.exit(fail ? 1 : 0);

@@ -49,4 +49,17 @@ t("convert_color nearest name tomato exact", txt(await callTools48Tool("convert_
 t("convert_color bad flatten_on → message, no crash", /not a colour/.test(txt(await callTools48Tool("convert_color", { colors: ["#000"], flatten_on: "nope" }))));
 t("MGDColorRef 148 names", Object.keys(MGDColorRef.NAMED).length === 148);
 t("MGDPaper/MGDLlmsTxt/MGDStoryboard exported", !!(MGDPaper.svg && MGDLlmsTxt.lint && MGDStoryboard.layout));
+// 13-Dec-2026 MCP failed-call log: "70 x 100 cm" (a poster size, not in the list) → custom size, not an error
+r = await callTools49Tool("get_paper_sizes", { query: "70 x 100 cm" });
+t("get_paper_sizes 70 x 100 cm → custom size + nearest B1", !r.isError && r.structuredContent.custom.w_mm === 700 && r.structuredContent.custom.h_mm === 1000 && r.structuredContent.nearest.id === "b1" && /size: 700mm 1000mm/.test(txt(r)), txt(r).slice(0, 300));
+r = await callTools49Tool("get_paper_sizes", { query: "70 x 100 cm", orientation: "landscape", unit: "cm" });
+t("get_paper_sizes custom landscape in cm", !r.isError && r.structuredContent.custom.w_mm === 1000 && /100 × 70 cm/.test(txt(r)), txt(r).slice(0, 300));
+// 13-Dec-2026: check_contrast accepts alternative field names (fg/bg, text_color/background_color, one colour)
+r = await callTools48Tool("check_contrast", { fg: "#333333", bg: "#ffffff" });
+t("check_contrast fg/bg aliases", !r.isError && /12.63:1/.test(txt(r)), txt(r).slice(0, 120));
+r = await callTools48Tool("check_contrast", { text_color: "#777777", background_color: "#ffffff" });
+t("check_contrast text_color/background_color aliases", !r.isError && /4.48:1/.test(txt(r)), txt(r).slice(0, 120));
+r = await callTools48Tool("check_contrast", { color: "#0055ff" });
+t("check_contrast one colour → white + black", !r.isError && r.structuredContent.pairs.length === 2, txt(r).slice(0, 120));
+t("check_contrast {} → still a clean error", (await callTools48Tool("check_contrast", {})).isError);
 console.log(`${ok} passed, ${fail} failed`); process.exit(fail ? 1 : 0);
