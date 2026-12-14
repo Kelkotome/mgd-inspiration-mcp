@@ -16,7 +16,7 @@ t("b73 tables bundled", !!MGD73M.BROCHURES && !!MGD73M.BANNERS && typeof MGD73M.
 t("2 tools in order", JSON.stringify(TOOL_DEFS.map((d) => d.name)) === JSON.stringify(NAMES), TOOL_DEFS.map((d) => d.name));
 for (const d of TOOL_DEFS) t(`${d.name}: 'Use when', < 650 chars, ≤ 1.6 KB, read-only, next hint`, d.description.startsWith("Use when") && d.description.length < 650 && spaced(d) <= 1640 && d.annotations.readOnlyHint && !d.annotations.openWorldHint && NEXT73[d.name] && d.inputSchema.type === "object", [d.description.length, spaced(d)]);
 t("isTools73Tool", NAMES.every(isTools73Tool) && !isTools73Tool("get_mockup_print_area") && !isTools73Tool("make_star_map"));
-t("isMockup73Call: only the ten b73 products", PRODUCTS73.length === 10 && PRODUCTS73.every((p) => isMockup73Call("get_mockup_print_area", { product: p })) && !["tshirt", "hoodie", "tote", "mug", "poster", "billboard", "nope"].some((p) => isMockup73Call("get_mockup_print_area", { product: p })) && !isMockup73Call("get_mockup_print_area", undefined) && !isMockup73Call("get_banner_spec", { product: "canvas" }));
+t("isMockup73Call: only the eleven b73 products (bcard 15-Dec)", PRODUCTS73.length === 11 && PRODUCTS73.every((p) => isMockup73Call("get_mockup_print_area", { product: p })) && !["tshirt", "hoodie", "tote", "mug", "poster", "billboard", "nope"].some((p) => isMockup73Call("get_mockup_print_area", { product: p })) && !isMockup73Call("get_mockup_print_area", undefined) && !isMockup73Call("get_banner_spec", { product: "canvas" }));
 
 // ---- brochure panels
 let r = await call("get_brochure_panels", {}), s = r.structuredContent;
@@ -49,7 +49,7 @@ t("roll-up 33 × 81: no grommets, stand note", s.grommets.total === 0 && /roll-u
 // ---- get_mockup_print_area: b73 products
 const defs = DEFS69.map((d) => JSON.parse(JSON.stringify(d))); const before = JSON.stringify(defs.find((d) => d.name === "get_mockup_print_area"));
 extendMockupDefs(defs); extendMockupDefs(defs); const md = defs.find((d) => d.name === "get_mockup_print_area");
-t("extendMockupDefs: enum = 6 b69 + 10 b73 products (idempotent), depth param, description extended, ≤ 1.6 KB, < 650 chars", md.inputSchema.properties.product.enum.length === 16 && md.inputSchema.properties.depth && /paper bags\.$/.test(md.description) && md.description.length < 650 && spaced(md) <= 1640 && before !== JSON.stringify(md), [md.description.length, spaced(md)]);
+t("extendMockupDefs: enum = 6 b69 + 11 b73 products (idempotent), depth param, description extended, ≤ 1.6 KB, < 650 chars", md.inputSchema.properties.product.enum.length === 17 && md.inputSchema.properties.depth && /business cards\.$/.test(md.description) && md.description.length < 650 && spaced(md) <= 1640 && before !== JSON.stringify(md), [md.description.length, spaced(md)]);
 t("extendMockupDefs leaves the other tools alone", JSON.stringify(defs.filter((d) => d.name !== "get_mockup_print_area")) === JSON.stringify(DEFS69.filter((d) => d.name !== "get_mockup_print_area")));
 const M = (a) => call("get_mockup_print_area", a);
 r = await M({ product: "canvas", size: "16x20" }); s = r.structuredContent;
@@ -68,7 +68,7 @@ r = await M({ product: "sticker", size: 3 }); t("sticker 3 in: 900 px, 975 px wi
 r = await M({ product: "banner", size: "3x8" }); t("banner 3 × 8 via print area: default 150 dpi, 12 grommets", r.structuredContent.dpi === 150 && r.structuredContent.areas[0].grommets === 12 && JSON.stringify(r.structuredContent.areas[0].px) === "[14400,5400]");
 r = await M({ product: "paperbag", size: "medium" }); s = r.structuredContent.areas[0];
 t("paper bag medium 10 × 5 × 13: front area 8 × 8.06 in", JSON.stringify(s.in) === "[8,8.06]" && s.bag_in.gusset === 5 && r.structuredContent.page.endsWith("/tools/paper-bag-mockup/"), s);
-for (const p of PRODUCTS73) { const rr = await M({ product: p }); t(`${p}: all areas, page link, text`, !rr.isError && rr.structuredContent.areas.length >= 2 && txt(rr).includes(`/tools/${{ paperbag: "paper-bag", polo: "polo-shirt" }[p] || p}-mockup/`)); }
+for (const p of PRODUCTS73) { const rr = await M({ product: p }); t(`${p}: all areas, page link, text`, !rr.isError && rr.structuredContent.areas.length >= 2 && txt(rr).includes(`/tools/${{ paperbag: "paper-bag", polo: "polo-shirt", bcard: "business-card" }[p] || p}-mockup/`)); }
 
 // ---- b69 products: the b69 handler still answers them, unchanged by importing this module
 for (const a of [{ product: "mug" }, { product: "tshirt", area: "pocket" }, { product: "billboard", size: "bulletin" }, { product: "poster", dpi: 150 }]) {

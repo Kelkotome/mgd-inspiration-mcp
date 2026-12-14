@@ -4,6 +4,7 @@
 // get_mockup_print_area itself lives in mcp_tools69.js and is unchanged for its six b69 products: index.js routes only the ten b73 products here
 // (isMockup73Call) and extendMockupDefs() adds them to the existing tool's product enum and description. Stateless: no D1/R2, no fetch.
 import { MGD73M as X } from "./tools_core73.js";
+import { MGD79A as FA } from "./tools_core79.js"; // 15-Dec-2026: business card sizes (same table as /tools/business-card-mockup/)
 
 const T = "https://madegooddesigns.com/tools";
 const ok = (text, structuredContent) => ({ content: [{ type: "text", text }], structuredContent });
@@ -119,8 +120,8 @@ function banner(a) {
 }
 
 // ---- get_mockup_print_area for the b73 products
-export const PRODUCTS73 = ["canvas", "magazine", "flyer", "brochure", "notebook", "polo", "cap", "sticker", "banner", "paperbag"];
-const PAGES73 = { canvas: "canvas-mockup", magazine: "magazine-mockup", flyer: "flyer-mockup", brochure: "brochure-mockup", notebook: "notebook-mockup", polo: "polo-shirt-mockup", cap: "cap-mockup", sticker: "sticker-mockup", banner: "banner-mockup", paperbag: "paper-bag-mockup" };
+export const PRODUCTS73 = ["canvas", "magazine", "flyer", "brochure", "notebook", "polo", "cap", "sticker", "banner", "paperbag", "bcard"];
+const PAGES73 = { canvas: "canvas-mockup", magazine: "magazine-mockup", flyer: "flyer-mockup", brochure: "brochure-mockup", notebook: "notebook-mockup", polo: "polo-shirt-mockup", cap: "cap-mockup", sticker: "sticker-mockup", banner: "banner-mockup", paperbag: "paper-bag-mockup", bcard: "business-card-mockup" };
 const STICKERS = { 2: 2, 3: 3, 4: 4, 5: 5 };
 const row = (label, w, h, dpi, extra) => Object.assign({ name: label, in: [r2(w), r2(h)], cm: [r2(w * 2.54), r2(h * 2.54)], px: dpi ? [px(w, dpi), px(h, dpi)] : null }, extra || {});
 function tableFor(pr, a) {
@@ -137,13 +138,18 @@ function tableFor(pr, a) {
     case "cap": return [X.CAP_AREA, "area", (k, v, dpi) => row(k, v[0], v[1], dpi, { label: v[2] }), "Structured six-panel cap; low-profile caps take smaller logos. Embroidery: keep text ≥ 0.25 in tall."];
     case "sticker": return [STICKERS, "size", (k, v, dpi) => row(`${v} × ${v} in sticker`, v, v, dpi, { with_bleed_px: dpi ? [px(v + 2 * B, dpi), px(v + 2 * B, dpi)] : null }), "Common square/die-cut sizes; add 1/8 in bleed, keep art 1/16 in inside the cut line."];
     case "banner": return [BAN, "size", (k, v, dpi) => row(v[2], v[0], v[1], dpi, { key: k, ft: [r2(v[0] / 12), r2(v[1] / 12)], grommets: k === "rollup" || k === "pole" ? 0 : X.grommets(v[0], v[1]).total }), "Banners are usually built at 100-150 dpi at full size (get_banner_spec gives grommet positions)."];
+    case "bcard": { const o = a.orient === undefined ? a.orientation : a.orient; if (o !== undefined && o !== "landscape" && o !== "portrait") return ["orient must be landscape or portrait."];
+      return [FA.CARDS, "size", (k, v, dpi) => { const [w, h] = o === "portrait" ? [v[1], v[0]] : [v[0], v[1]];
+        return row(v[2], w, h, dpi, { key: k, mm: [Math.round(w * 25.4), Math.round(h * 25.4)], with_bleed_in: [r4(w + 2 * B), r4(h + 2 * B)], with_bleed_px: dpi ? [px(w + 2 * B, dpi), px(h + 2 * B, dpi)] : null, safe_area_in: [r4(w - 2 * B), r4(h - 2 * B)] }); },
+        "Trim size; add 1/8 in (3 mm) bleed on each edge and keep text 1/8 in inside the trim. Same size front and back; for portrait swap width and height."]; }
     default: return [X.PAPER_BAGS, "size", (k, v, dpi) => row(v[3], v[0] * 0.8, v[1] * 0.62, dpi, { key: k, bag_in: { width: v[0], gusset: v[2], height: v[1] }, gusset_area_in: [r2(v[2] * 0.7), r2(v[1] * 0.62)] }), "Front print area (about 80% of the width × 62% of the height, clear of the top fold and bottom crease)."];
   }
 }
 // 9-Nov-2026 (mcp-errors-r1): product names as people write them ("T-shirt", "tote bag", "mugs", "paper bag") map to the keys
 const PRODUCT_ALIASES = { tee: "tshirt", shirt: "tshirt", tshirts: "tshirt", tees: "tshirt", hoody: "hoodie", sweatshirt: "hoodie", totebag: "tote", bag: "tote",
   coffeemug: "mug", cup: "mug", billboards: "billboard", canvasprint: "canvas", magazinecover: "magazine", leaflet: "flyer", flier: "flyer", pamphlet: "brochure",
-  journal: "notebook", poloshirt: "polo", hat: "cap", baseballcap: "cap", label: "sticker", decal: "sticker", vinylbanner: "banner", shoppingbag: "paperbag", giftbag: "paperbag" };
+  journal: "notebook", poloshirt: "polo", hat: "cap", baseballcap: "cap", label: "sticker", decal: "sticker", vinylbanner: "banner", shoppingbag: "paperbag", giftbag: "paperbag",
+  businesscard: "bcard", card: "bcard", namecard: "bcard", callingcard: "bcard", visitingcard: "bcard", bizcard: "bcard" };
 export function normMockupProduct(p) {
   if (typeof p !== "string") return p;
   let k = p.toLowerCase().replace(/[^a-z]/g, "");
@@ -168,10 +174,10 @@ export function callMockup73(a) {
     if (k in table) keys = [k]; else miss = `"${str(key, 30)}" is not one of ${keys.join(", ")}, so every option is listed.`;
   }
   const rows = keys.map((k) => build(k, table[k], dpi)), page = `${T}/${PAGES73[pr]}/`;
-  const label = { paperbag: "Paper bag", polo: "Polo shirt" }[pr] || pr[0].toUpperCase() + pr.slice(1);
+  const label = { paperbag: "Paper bag", polo: "Polo shirt", bcard: "Business card" }[pr] || pr[0].toUpperCase() + pr.slice(1);
   const fmt = (r) => `${r.label || r.name}: ${r.in[0]} × ${r.in[1]} in (${r.cm[0]} × ${r.cm[1]} cm)${r.px ? `, ${r.px[0].toLocaleString("en-US")} × ${r.px[1].toLocaleString("en-US")} px at ${dpi} dpi` : ""}` +
     (r.wrap_artwork_in ? `; wrap artwork ${r.wrap_artwork_in[0]} × ${r.wrap_artwork_in[1]} in` : "") + (r.outside_panels_in ? `; outside panels ${r.outside_panels_in.join(" / ")} in, cover = panel ${r.cover_panel}` : "") +
-    (r.grommets ? `; ${r.grommets} grommets` : "") + (r.bag_in ? ` on a ${r.bag_in.width} × ${r.bag_in.gusset} × ${r.bag_in.height} in bag` : "");
+    (r.with_bleed_px && pr === "bcard" ? `; with bleed ${r.with_bleed_px[0].toLocaleString("en-US")} × ${r.with_bleed_px[1].toLocaleString("en-US")} px` : "") + (r.grommets ? `; ${r.grommets} grommets` : "") + (r.bag_in ? ` on a ${r.bag_in.width} × ${r.bag_in.gusset} × ${r.bag_in.height} in bag` : "");
   const lines = [`**${label} print area${rows.length > 1 ? "s" : ""}:**`].concat(rows.map((r) => "- " + fmt(r)), miss ? [miss] : [], note, "Place your design on the product and download the mockup: " + page);
   return ok(lines.join("\n"), { product: pr, dpi, areas: rows, page });
 }
@@ -181,9 +187,9 @@ export function extendMockupDefs(list) {
   const p = d.inputSchema.properties;
   p.product = Object.assign({}, p.product, { enum: p.product.enum.concat(PRODUCTS73) });
   p.area = Object.assign({}, p.area, { description: p.area.description.replace(/ Omit for all\.$/, "") + "; polo: left|center|back|sleeve; cap: front|side. Omit for all." });
-  p.size = Object.assign({}, p.size, { description: p.size.description.replace(/ Omit for all\.$/, "") + "; b73 products: omit to list all (e.g. canvas 16x20, flyer a5, brochure letter-roll, banner 3x8, paperbag medium)." });
+  p.size = Object.assign({}, p.size, { description: p.size.description.replace(/ Omit for all\.$/, "") + "; b73 products: omit to list all (e.g. canvas 16x20, flyer a5, brochure letter-roll, banner 3x8, paperbag medium, bcard eu)." });
   p.depth = { type: "string", enum: Object.keys(X.CANVAS_DEPTHS), description: "Canvas (default gallery)." };
-  d.description = d.description.replace(/\.$/, "") + "; plus canvas wraps, magazines, flyers, brochures, notebooks, polos, caps, stickers, banners and paper bags.";
+  d.description = d.description.replace(/\.$/, "") + "; plus canvas wraps, magazines, flyers, brochures, notebooks, polos, caps, stickers, banners, paper bags, business cards.";
   Object.defineProperty(d, "__b73", { value: true, enumerable: false });
   return list;
 }
