@@ -102,5 +102,28 @@ t("MCP_CACHE=0 writes nothing to the cache", shim.stats.put === before, shim.sta
 loads = 0; await C.shared(ON.env, "t-drop", 600, L([1])); await C.dropShared(ON.env, ["t-drop"]); await C.shared(ON.env, "t-drop", 600, L([1]));
 t("dropShared() forgets an entry (memory and Cache API)", loads === 2, loads);
 
+// ---- 5. parallel calls on a cold isolate share one load (19-Dec-2026)
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const slow = (v, ms = 30) => async () => { loads++; await sleep(ms); return v; };
+const four = (name, ld) => Promise.all([1, 2, 3, 4].map(() => C.shared(ON.env, name, 600, ld)));
+C._memClear(); loads = 0; const par = await four("t-par", slow([5]));
+t("4 parallel misses load once and all get the value", loads === 1 && par.every((v) => v[0] === 5), `${loads} ${JSON.stringify(par)}`);
+loads = 0; await Promise.all([1, 2, 3, 4].map(() => C.shared(OFF.env, "t-par-off", 600, slow([5]))));
+t("MCP_CACHE=0 does not share loads", loads === 4, loads);
+let first = true; const flaky = async () => { loads++; const f = first; first = false; await sleep(20); if (f) throw new Error("D1 down"); return [6]; };
+loads = 0; const fl = await Promise.allSettled([1, 2, 3, 4].map(() => C.shared(ON.env, "t-flaky", 600, flaky)));
+t("a failed load reaches only its own caller; the others load again", fl.filter((r) => r.status === "rejected").length === 1 && fl.filter((r) => r.status === "fulfilled" && r.value[0] === 6).length === 3, JSON.stringify(fl));
+C._joinMs(50); first = true; const stuck = () => { loads++; if (first) { first = false; return new Promise(() => {}); } return Promise.resolve([7]); };
+loads = 0; C.shared(ON.env, "t-stuck", 600, stuck); await sleep(5);
+const st = await Promise.race([C.shared(ON.env, "t-stuck", 600, stuck), sleep(2000)]);
+t("a load that never settles (cancelled request) does not hang the others", st && st[0] === 7, JSON.stringify(st)); C._joinMs(10000);
+loads = 0; const old = C.shared(ON.env, "t-race", 600, slow(["old"], 40)); await sleep(5); await C.dropShared(ON.env, ["t-race"]);
+const fresh = await C.shared(ON.env, "t-race", 600, slow(["new"], 5)); await old; const after = await C.shared(ON.env, "t-race", 600, slow(["x"]));
+t("a load that started before an ingest is neither joined nor stored", fresh[0] === "new" && after[0] === "new" && loads === 2, `${fresh} ${after} ${loads}`);
+C._memClear(); shim.store.clear(); (await import("../src/ui_screens.js")).uiIndexReset(); const u0 = ON.dbStats.sql.length;
+await Promise.all(["login", "pricing", "checkout", "dashboard"].map((q) => callTool(worker, ON.env, "search_ui_screens", { query: q })));
+const pulls = ON.dbStats.sql.slice(u0).filter((q) => /SELECT \* FROM items/.test(q) && /collection='ui'/.test(q)).length;
+t("4 parallel search_ui_screens on a cold isolate read the UI rows once", pulls === 1, pulls);
+
 console.log(`${ok} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

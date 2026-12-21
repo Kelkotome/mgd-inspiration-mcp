@@ -707,8 +707,10 @@ export function uiIndexReset() { UI_IDX = null; }
 async function uiSearchIndex(env) {
   if (UI_IDX && Date.now() - UI_IDX.at < 10 * 60 * 1000 && !cacheOff(env)) return UI_IDX.idx;
   const rows = await uiAllRows(env);
+  // same cached rows = same index: parallel searches on a cold isolate build it once (buildIndex is synchronous, so the first one is done)
+  if (UI_IDX && UI_IDX.rows === rows && !cacheOff(env)) { UI_IDX.at = Date.now(); return UI_IDX.idx; }
   const idx = buildIndex(rows, UI_PATTERNS, UI_ELEMENTS);
-  UI_IDX = { at: Date.now(), idx };
+  UI_IDX = { at: Date.now(), idx, rows };
   return idx;
 }
 
