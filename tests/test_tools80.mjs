@@ -15,7 +15,7 @@ const dim = (y, m) => new Date(Date.UTC(y, m, 0)).getUTCDate(), wd = (y, m, d) =
 const iso = (ms) => new Date(ms).toISOString().slice(0, 10);
 
 t("no window/document global leaked", typeof globalThis.window === "undefined" && typeof globalThis.document === "undefined");
-t("cores bundled (habit, badge, 83 icons)", typeof MGD80C.habit.layout === "function" && typeof MGD80D.badge === "function" && Object.keys(MGD72Icons.icons).length === 83);
+t("cores bundled (habit, badge, 91 icons: 83 + 8 award icons 22-Dec)", typeof MGD80C.habit.layout === "function" && typeof MGD80D.badge === "function" && Object.keys(MGD72Icons.icons).length === 91 && ["trophy", "award", "medal", "crown", "flag", "anchor", "leaf", "mountain"].every((k) => MGD72Icons.icons[k]));
 t("2 tools in order", JSON.stringify(TOOL_DEFS.map((d) => d.name)) === JSON.stringify(NAMES), TOOL_DEFS.map((d) => d.name));
 for (const d of TOOL_DEFS) {
   const size = spaced(d);
