@@ -39,7 +39,7 @@ def make(r):
     im=im.convert('RGB')
     if im.width<240 or im.height<90: return None
     s=slug(r['Title']); p=im.copy(); p.thumbnail((960,1200)); p.save(f'{OUT}/p/{s}.webp',quality=82)
-    by=r['Creator'] or 'Unknown creator'; cr=f'Photo: {by} on {r["Library"]}, {r["Licence"]}'
+    by=r['Creator'] or 'Unknown creator'; cr=by if r.get('Article') else f'Photo: {by} on {r["Library"]}, {r["Licence"]}'
     c=Image.new('RGB',(1080,1350),DK); d=ImageDraw.Draw(c); ft,fb=font(62,True),font(35); T,Bd=wrap(d,r['Title'],ft,940),wrap(d,r['What is wrong'],fb,940); ph=1350-(len(T)*70+len(Bd)*47+190)
     place(c,im,(0,0,1080,ph)); y=ph+38
     for l in T: d.text((70,y),l,font=ft,fill='white'); y+=70
@@ -48,8 +48,10 @@ def make(r):
     d.text((70,1350-52),cr,font=fitline(d,cr,26,600),fill=(166,170,178),anchor='ls'); d.text((1010,1350-52),'madegooddesigns.com',font=font(27,True),fill='white',anchor='rs'); c.save(f'{OUT}/c/{s}.jpg',quality=86,optimize=True)
     c=Image.new('RGB',(1200,630),DK); d=ImageDraw.Draw(c); ft=fitline(d,r['Title'],50,1100,bold=True); place(c,im,(0,0,1200,490))
     d.text((50,555),r['Title'],font=ft,fill='white',anchor='ls'); d.text((50,602),cr,font=fitline(d,cr,23,760),fill=(166,170,178),anchor='ls'); d.text((1150,602),'Made Bad Designs',font=font(26,True),fill='white',anchor='rs'); c.save(f'{OUT}/o/{s}.jpg',quality=84,optimize=True)
-    return dict(s=s,t=r['Title'],w=r['What is wrong'],k=KIND[r['Type of mistake']],by=by,lic=r['Licence'],lu=r['Licence page'] or '',src=r['Source page'],lib=r['Library'],iw=p.width,ih=p.height)
-P=[r for r in json.load(open(PK)) if r['ID'] not in SKIP]; P.sort(key=lambda r:FIRST.index(r['ID']) if r['ID'] in FIRST else 99)
+    return dict(s=s,t=r['Title'],w=r['What is wrong'],k=KIND[r['Type of mistake']],by=by,lic=r['Licence'],lu=r['Licence page'] or '',src=r['Source page'],lib=r['Library'],iw=p.width,ih=p.height,**({'art':r['Article']} if r.get('Article') else {}))
+# our own article cases come first: scripts/bad_design_articles.json, pictures <ID>.img in the same folder as the others
+AR=[dict({'Licence':'','Licence page':'','Source page':'','Library':'','Creator':'Picture made by Made Good Designs'},**r) for r in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'bad_design_articles.json')))]
+P=[r for r in json.load(open(PK)) if r['ID'] not in SKIP]; P.sort(key=lambda r:FIRST.index(r['ID']) if r['ID'] in FIRST else 99); P=AR+P
 with ThreadPoolExecutor(3) as e: D=[x for x in e.map(make,P) if x]
 assert len({d['s'] for d in D})==len(D),'two examples share an address'
 json.dump(D,open(f'{OUT}/data.json','w'),ensure_ascii=False,separators=(',',':')); print(len(D),'examples',sum(os.path.getsize(f'{OUT}/{k}/{f}') for k in 'pco' for f in os.listdir(f'{OUT}/{k}'))//1000,'KB')
