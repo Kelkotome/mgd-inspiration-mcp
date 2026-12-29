@@ -6,6 +6,7 @@ import GALLERY_HTML from "./ui/gallery.html";
 import ADD_HTML from "./ui/add.html";
 import ANNUAL_HTML from "./ui/annual-reports.html";
 import MUSEUM_HTML from "./ui/museum.html";
+import { badDesignsRoute } from "./bad_designs.js";
 import BOARD_CANVAS_JS from "./ui/board-canvas.html"; // plain JS, imported as Text via the *.html rule
 import SAVE_HTML from "./ui/save.html";
 import { extractSpec } from "./ui_spec.js";
@@ -139,7 +140,7 @@ async function route(request, env, ctx) {
     try {
       // ---- Pages (inject the mount base so the front-end builds correct URLs) ----
       // Trailing-slash variants of collection pages → canonical (articles and people link both ways)
-      if (method === "GET" && /^\/(museum|annual-reports|ui)(\/.*)?\/$/.test(path)) return Response.redirect(new URL(base + uiNoSlash(path), request.url).toString(), 301);
+      if (method === "GET" && /^\/(museum|annual-reports|ui|bad-designs)(\/.*)?\/$/.test(path)) return Response.redirect(new URL(base + uiNoSlash(path), request.url).toString(), 301);
       if (path === "/" && method === "GET") return html(injectBase(GALLERY_HTML, base));
       if (path === "/add" && method === "GET") return html(injectBase(ADD_HTML, base));
       if (path === "/annual-reports" && method === "GET") return html(injectBase(ANNUAL_HTML, base));
@@ -151,6 +152,7 @@ async function route(request, env, ctx) {
           + WORKER_SITEMAPS.map((p) => `<sitemap><loc>${origin}${base}${p}</loc><lastmod>${today}</lastmod></sitemap>`).join("\n") + `\n</sitemapindex>`,
           { headers: { "Content-Type": "application/xml; charset=utf-8", "Cache-Control": "public, max-age=3600" } });
       }
+      if (path === "/bad-designs" || path.startsWith("/bad-designs/")) { const r = await badDesignsRoute(path, request, env, ctx, base, UI_H); if (r) return r; } // Made Bad Designs (30-Dec-2026), data in R2
       if (path === "/museum" && method === "GET") return html(injectBase(MUSEUM_HTML, base));
       if (method === "GET" && (path === "/ui" || path.startsWith("/ui/"))) { const r = await uiRoute(path, request, env, ctx, base, UI_H); if (r) return r; }
       // No-login MCP moodboards (2-Nov-2026): public unlisted page + report button; admin disable.
@@ -3266,7 +3268,7 @@ function rowToItem(r, env) {
 // Collection sitemaps listed in /sitemap_index.xml (paths under the mount base). Add new collections here.
 // Trailing slash off, and straight to a moved template page, so an old URL with a slash is still one hop.
 function uiNoSlash(path) { const p = path.replace(/\/+$/, ""), m = p.match(/^\/ui\/([a-z0-9-]+)$/), to = m && uiMovedPath(m[1]); return to ? `/ui/${to}` : p; }
-const WORKER_SITEMAPS = ["/ui/sitemap.xml", "/museum/sitemap.xml", "/annual-reports/sitemap.xml"];
+const WORKER_SITEMAPS = ["/ui/sitemap.xml", "/museum/sitemap.xml", "/annual-reports/sitemap.xml", "/bad-designs/sitemap.xml"];
 const UI_H = { escHtml, GTAG, themeify, saveWidget, backLink, edgeCache, rowToItem };
 
 function safeArr(s) { try { const v = JSON.parse(s || "[]"); return Array.isArray(v) ? v : []; } catch (_) { return []; } }
