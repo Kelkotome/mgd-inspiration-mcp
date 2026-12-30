@@ -27,5 +27,41 @@
   "What is wrong": "The winner is in tiny letters at the bottom right of the card. The host read out the first runner-up instead.",
   "Type of mistake": "Products, places and forms",
   "Article": "/steve-harvey-miss-universe-card-oscars-envelope/"
+ },
+ {
+  "ID": "art-cs",
+  "Title": "Why does everyone hate Comic Sans?",
+  "What is wrong": "It is a friendly font for children and comics that ended up on warning signs, legal letters and memorials.",
+  "Type of mistake": "Kerning and spacing",
+  "Article": "/why-people-hate-comic-sans/"
+ },
+ {
+  "ID": "art-mg",
+  "Title": "Same numbers, two stories",
+  "What is wrong": "Both charts show 48 and 52 percent. On the left the axis starts at 47, so the second bar looks five times as tall.",
+  "Type of mistake": "Misleading charts",
+  "Article": "/misleading-graphs/"
+ },
+ {
+  "ID": "art-nd",
+  "Title": "Push or pull?",
+  "What is wrong": "The handle asks to be pulled and the sign says push. Designers call this a Norman door.",
+  "Type of mistake": "Products, places and forms",
+  "Article": "/norman-doors/"
+ },
+ {
+  "ID": "art-km",
+  "Title": "Kerning, or keming?",
+  "What is wrong": "Set the r and the n too close and they turn into an m, so the word kerning misspells itself.",
+  "Type of mistake": "Kerning and spacing",
+  "Article": "/keming-bad-kerning-examples/"
+ },
+ {
+  "ID": "art-rb",
+  "Title": "The logo that lasted a week",
+  "What is wrong": "In October 2010 Gap swapped its blue box for plain Helvetica and a small square. The old logo was back seven days later.",
+  "Type of mistake": "Kerning and spacing",
+  "Article": "/failed-rebrands/",
+  "Creator": "Gap logos, shown for comment. Sketch made by Made Good Designs"
  }
 ]
